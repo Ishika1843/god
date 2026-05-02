@@ -1,0 +1,2772 @@
+2026-04-21 15:21:44,617 [INFO] 🔌 Initializing scraper DB connection pool...
+2026-04-21 15:21:44,736 [INFO] ✅ Trustpilot reviews table ready
+2026-04-21 15:21:44,737 [INFO] 🕸️  Trustpilot Scraper Agent Starting...
+2026-04-21 15:21:44,737 [INFO]    Mode      : Default (Config)
+2026-04-21 15:21:44,737 [INFO]    Database  : ccms
+2026-04-21 15:21:44,737 [INFO]    Companies : 1
+2026-04-21 15:21:44,737 [INFO]    Max pages : 10
+2026-04-21 15:21:44,737 [INFO]    Page delay: 3s
+2026-04-21 15:21:44,737 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:21:44,737 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-21 15:21:44,737 [INFO]   🏢 Company : Amazon.com
+2026-04-21 15:21:44,737 [INFO]   🌐 URL     : https://www.trustpilot.com/review/amazon.com
+2026-04-21 15:21:44,737 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:21:44,737 [INFO]   [Page 1] Fetching...
+2026-04-21 15:21:44,944 [INFO] HTTP Request: GET https://www.trustpilot.com/review/amazon.com?page=1&sort=recency "HTTP/1.1 403 Forbidden"
+2026-04-21 15:21:44,945 [ERROR]    ❌ Fetch error page 1: Client error '403 Forbidden' for url 'https://www.trustpilot.com/review/amazon.com?page=1&sort=recency'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-04-21 15:21:44,945 [ERROR]   ❌ Could not reach amazon.com
+2026-04-21 15:21:44,945 [INFO] 
+============================================================
+2026-04-21 15:21:44,945 [INFO]   🕸️  SCRAPER COMPLETE
+2026-04-21 15:21:44,945 [INFO] ============================================================
+2026-04-21 15:21:44,945 [INFO]   ✅ New saved   : 0
+2026-04-21 15:21:44,945 [INFO]   ⏭️  Duplicates  : 0
+2026-04-21 15:21:44,945 [INFO]   ⏱️  Total time  : 208ms
+2026-04-21 15:21:44,948 [INFO]   📦 Total in DB : 5
+2026-04-21 15:21:44,949 [INFO] 
+  BY PLATFORM:
+2026-04-21 15:21:44,949 [INFO]     Trustpilot           █████ (5)
+2026-04-21 15:21:44,950 [INFO] 
+  BY RATING:
+2026-04-21 15:21:44,950 [INFO]     5★  █ (1)
+2026-04-21 15:21:44,950 [INFO]     4★  █ (1)
+2026-04-21 15:21:44,950 [INFO]     2★  ██ (2)
+2026-04-21 15:21:44,950 [INFO]     1★  █ (1)
+2026-04-21 15:21:44,950 [INFO] 
+  ➡️  Next step → Intent Agent will classify new reviews automatically
+2026-04-21 15:21:44,950 [INFO]   📄 Log saved  → scraper_agent.log
+2026-04-21 15:21:44,950 [INFO] ============================================================
+
+2026-04-21 15:28:22,645 [INFO] 🔌 Initializing scraper DB connection pool...
+2026-04-21 15:28:22,676 [INFO] ✅ Trustpilot reviews table ready
+2026-04-21 15:28:22,676 [INFO] 🕸️  Trustpilot Scraper Agent Starting...
+2026-04-21 15:28:22,676 [INFO]    Mode      : Default (Config)
+2026-04-21 15:28:22,676 [INFO]    Database  : ccms
+2026-04-21 15:28:22,676 [INFO]    Companies : 1
+2026-04-21 15:28:22,676 [INFO]    Max pages : 10
+2026-04-21 15:28:22,676 [INFO]    Page delay: 3s
+2026-04-21 15:28:22,676 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:28:22,676 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-21 15:28:22,676 [INFO]   🏢 Company : Amazon.com
+2026-04-21 15:28:22,676 [INFO]   🌐 URL     : https://www.trustpilot.com/review/amazon.com
+2026-04-21 15:28:22,676 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:28:22,676 [INFO]   [Page 1] Fetching...
+2026-04-21 15:28:41,558 [INFO] HTTP Request: GET https://www.trustpilot.com/review/amazon.com?page=1&sort=recency "HTTP/1.1 403 Forbidden"
+2026-04-21 15:28:41,559 [ERROR]    ❌ Fetch error page 1: Client error '403 Forbidden' for url 'https://www.trustpilot.com/review/amazon.com?page=1&sort=recency'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-04-21 15:28:41,559 [ERROR]   ❌ Could not reach amazon.com
+2026-04-21 15:28:41,560 [INFO] 
+============================================================
+2026-04-21 15:28:41,560 [INFO]   🕸️  SCRAPER COMPLETE
+2026-04-21 15:28:41,560 [INFO] ============================================================
+2026-04-21 15:28:41,560 [INFO]   ✅ New saved   : 0
+2026-04-21 15:28:41,560 [INFO]   ⏭️  Duplicates  : 0
+2026-04-21 15:28:41,560 [INFO]   ⏱️  Total time  : 18883ms
+2026-04-21 15:28:41,561 [INFO]   📦 Total in DB : 5
+2026-04-21 15:28:41,562 [INFO] 
+  BY PLATFORM:
+2026-04-21 15:28:41,562 [INFO]     Trustpilot           █████ (5)
+2026-04-21 15:28:41,562 [INFO] 
+  BY RATING:
+2026-04-21 15:28:41,562 [INFO]     5★  █ (1)
+2026-04-21 15:28:41,562 [INFO]     4★  █ (1)
+2026-04-21 15:28:41,562 [INFO]     2★  ██ (2)
+2026-04-21 15:28:41,562 [INFO]     1★  █ (1)
+2026-04-21 15:28:41,562 [INFO] 
+  ➡️  Next step → Intent Agent will classify new reviews automatically
+2026-04-21 15:28:41,562 [INFO]   📄 Log saved  → scraper_agent.log
+2026-04-21 15:28:41,562 [INFO] ============================================================
+
+2026-04-21 15:39:57,351 [INFO] 🔌 Initializing scraper DB connection pool...
+2026-04-21 15:39:57,438 [INFO] ✅ Trustpilot reviews table ready
+2026-04-21 15:39:57,438 [INFO] 🕸️  Trustpilot Scraper Agent Starting...
+2026-04-21 15:39:57,438 [INFO]    Mode      : Default (Config)
+2026-04-21 15:39:57,438 [INFO]    Database  : ccms
+2026-04-21 15:39:57,438 [INFO]    Companies : 1
+2026-04-21 15:39:57,438 [INFO]    Max pages : 10
+2026-04-21 15:39:57,438 [INFO]    Page delay: 3s
+2026-04-21 15:39:57,438 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:39:57,438 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-21 15:39:57,438 [INFO]   🏢 Company : Www.britishairways.com
+2026-04-21 15:39:57,438 [INFO]   🌐 URL     : https://www.trustpilot.com/review/www.britishairways.com
+2026-04-21 15:39:57,438 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:39:57,438 [INFO]   [Page 1] Fetching...
+2026-04-21 15:39:57,586 [INFO] HTTP Request: GET https://www.trustpilot.com/review/www.britishairways.com?page=1&sort=recency "HTTP/1.1 403 Forbidden"
+2026-04-21 15:39:57,587 [ERROR]    ❌ Fetch error page 1: Client error '403 Forbidden' for url 'https://www.trustpilot.com/review/www.britishairways.com?page=1&sort=recency'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-04-21 15:39:57,587 [ERROR]   ❌ Could not reach www.britishairways.com
+2026-04-21 15:39:57,587 [INFO] 
+============================================================
+2026-04-21 15:39:57,587 [INFO]   🕸️  SCRAPER COMPLETE
+2026-04-21 15:39:57,587 [INFO] ============================================================
+2026-04-21 15:39:57,587 [INFO]   ✅ New saved   : 0
+2026-04-21 15:39:57,587 [INFO]   ⏭️  Duplicates  : 0
+2026-04-21 15:39:57,587 [INFO]   ⏱️  Total time  : 148ms
+2026-04-21 15:39:57,588 [INFO]   📦 Total in DB : 5
+2026-04-21 15:39:57,589 [INFO] 
+  BY PLATFORM:
+2026-04-21 15:39:57,589 [INFO]     Trustpilot           █████ (5)
+2026-04-21 15:39:57,589 [INFO] 
+  BY RATING:
+2026-04-21 15:39:57,589 [INFO]     5★  █ (1)
+2026-04-21 15:39:57,589 [INFO]     4★  █ (1)
+2026-04-21 15:39:57,590 [INFO]     2★  ██ (2)
+2026-04-21 15:39:57,590 [INFO]     1★  █ (1)
+2026-04-21 15:39:57,590 [INFO] 
+  ➡️  Next step → Intent Agent will classify new reviews automatically
+2026-04-21 15:39:57,590 [INFO]   📄 Log saved  → scraper_agent.log
+2026-04-21 15:39:57,590 [INFO] ============================================================
+
+2026-04-21 15:50:33,139 [INFO] 🔌 Initializing scraper DB connection pool...
+2026-04-21 15:50:33,167 [INFO] ✅ Trustpilot reviews table ready
+2026-04-21 15:50:33,167 [INFO] 🕸️  Trustpilot Scraper Agent Starting (Playwright)...
+2026-04-21 15:50:33,167 [INFO]    Mode      : Config ([('Britishairways', 'www.britishairways.com')])
+2026-04-21 15:50:33,167 [INFO]    Database  : ccms
+2026-04-21 15:50:33,167 [INFO]    Companies : 1
+2026-04-21 15:50:33,167 [INFO]    Max pages : 10
+2026-04-21 15:50:33,167 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:50:33,167 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-21 15:50:33,167 [INFO]   🏢 Company : Britishairways
+2026-04-21 15:50:33,167 [INFO]   🌐 URL     : https://www.trustpilot.com/review/www.britishairways.com
+2026-04-21 15:50:33,167 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:50:34,895 [INFO]   [Page 1] Fetching with Playwright browser...
+2026-04-21 15:50:37,790 [INFO]    📊 Found 15,373 total reviews → scraping 10 pages (max=10)
+2026-04-21 15:50:37,809 [INFO]   [Page 1] 20 reviews parsed
+2026-04-21 15:50:37,813 [ERROR] ❌ Save failed for TP-F203F238: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,814 [ERROR] ❌ Save failed for TP-C9E87BF8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,814 [ERROR] ❌ Save failed for TP-8233204D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,814 [ERROR] ❌ Save failed for TP-5D0E7714: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,815 [ERROR] ❌ Save failed for TP-C0550732: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,815 [ERROR] ❌ Save failed for TP-E38C949D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,815 [ERROR] ❌ Save failed for TP-3183BC22: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,816 [ERROR] ❌ Save failed for TP-26C4EF21: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,816 [ERROR] ❌ Save failed for TP-65B3478E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,816 [ERROR] ❌ Save failed for TP-AC77F7F0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,816 [ERROR] ❌ Save failed for TP-59FEF21B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,817 [ERROR] ❌ Save failed for TP-5D899E6D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,817 [ERROR] ❌ Save failed for TP-56A3B8B6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,817 [ERROR] ❌ Save failed for TP-9471923B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,817 [ERROR] ❌ Save failed for TP-6E2694F5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,818 [ERROR] ❌ Save failed for TP-5AFD05E7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,818 [ERROR] ❌ Save failed for TP-5F00A416: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,818 [ERROR] ❌ Save failed for TP-8F200B93: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,819 [ERROR] ❌ Save failed for TP-84FF85B3: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,819 [ERROR] ❌ Save failed for TP-5530E8E6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:37,819 [INFO]   [Page 1] ✅ 0 saved  ⏭️  20 duplicates
+2026-04-21 15:50:37,819 [INFO]   [Page 2/10] Fetching...
+2026-04-21 15:50:40,791 [INFO]   [Page 2/10] 20 parsed
+2026-04-21 15:50:40,792 [ERROR] ❌ Save failed for TP-2E0006F4: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,792 [ERROR] ❌ Save failed for TP-86BA5771: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,792 [ERROR] ❌ Save failed for TP-C6D93514: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,793 [ERROR] ❌ Save failed for TP-30B4C133: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,793 [ERROR] ❌ Save failed for TP-93AA6468: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,793 [ERROR] ❌ Save failed for TP-640DA317: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,793 [ERROR] ❌ Save failed for TP-D4504713: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,794 [ERROR] ❌ Save failed for TP-A885DB47: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,794 [ERROR] ❌ Save failed for TP-67281A64: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,794 [ERROR] ❌ Save failed for TP-412B88E9: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,794 [ERROR] ❌ Save failed for TP-79AD96F0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,794 [ERROR] ❌ Save failed for TP-2BCEA5B7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,795 [ERROR] ❌ Save failed for TP-D8680A22: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,795 [ERROR] ❌ Save failed for TP-D51548AA: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,795 [ERROR] ❌ Save failed for TP-D7C8D7C7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,795 [ERROR] ❌ Save failed for TP-7BF99E1F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,796 [ERROR] ❌ Save failed for TP-361C2A68: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,796 [ERROR] ❌ Save failed for TP-39EA5ECB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,796 [ERROR] ❌ Save failed for TP-0EF691E8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,796 [ERROR] ❌ Save failed for TP-CD9649E7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:40,796 [INFO]   [Page 2/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:50:43,798 [INFO]   [Page 3/10] Fetching...
+2026-04-21 15:50:46,690 [INFO]   [Page 3/10] 20 parsed
+2026-04-21 15:50:46,693 [ERROR] ❌ Save failed for TP-41F612F4: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,693 [ERROR] ❌ Save failed for TP-D2869FE6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,694 [ERROR] ❌ Save failed for TP-1B0D733D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,694 [ERROR] ❌ Save failed for TP-69CF17D4: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,694 [ERROR] ❌ Save failed for TP-15E4FEF6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,694 [ERROR] ❌ Save failed for TP-918C77E7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,695 [ERROR] ❌ Save failed for TP-141A73FC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,695 [ERROR] ❌ Save failed for TP-6E85984A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,695 [ERROR] ❌ Save failed for TP-4EE1B118: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,696 [ERROR] ❌ Save failed for TP-A4A88572: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,696 [ERROR] ❌ Save failed for TP-7028E16D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,696 [ERROR] ❌ Save failed for TP-95F6C852: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,696 [ERROR] ❌ Save failed for TP-2CE76AE9: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,697 [ERROR] ❌ Save failed for TP-7274D5AF: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,697 [ERROR] ❌ Save failed for TP-3F855986: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,697 [ERROR] ❌ Save failed for TP-12BDBE47: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,697 [ERROR] ❌ Save failed for TP-C03A6274: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,697 [ERROR] ❌ Save failed for TP-69ED7BC0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,698 [ERROR] ❌ Save failed for TP-E071086D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,698 [ERROR] ❌ Save failed for TP-9A37F43B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:46,698 [INFO]   [Page 3/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:50:49,703 [INFO]   [Page 4/10] Fetching...
+2026-04-21 15:50:53,137 [INFO]   [Page 4/10] 20 parsed
+2026-04-21 15:50:53,139 [ERROR] ❌ Save failed for TP-3B830293: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,139 [ERROR] ❌ Save failed for TP-330D4C8F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,140 [ERROR] ❌ Save failed for TP-56AC78FB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,140 [ERROR] ❌ Save failed for TP-3CC5B60A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,140 [ERROR] ❌ Save failed for TP-548F505E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,141 [ERROR] ❌ Save failed for TP-C13EA316: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,141 [ERROR] ❌ Save failed for TP-A1898E57: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,141 [ERROR] ❌ Save failed for TP-A405D725: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,141 [ERROR] ❌ Save failed for TP-A67376A0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,142 [ERROR] ❌ Save failed for TP-3B3C2C07: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,142 [ERROR] ❌ Save failed for TP-D76E560B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,142 [ERROR] ❌ Save failed for TP-0DA6C84F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,142 [ERROR] ❌ Save failed for TP-73BF3D12: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,143 [ERROR] ❌ Save failed for TP-E7871A9B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,143 [ERROR] ❌ Save failed for TP-177293F8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,143 [ERROR] ❌ Save failed for TP-C6F1579A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,143 [ERROR] ❌ Save failed for TP-F7DEC33C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,143 [ERROR] ❌ Save failed for TP-4A62AE43: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,144 [ERROR] ❌ Save failed for TP-25C91D85: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,144 [ERROR] ❌ Save failed for TP-08839974: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:53,144 [INFO]   [Page 4/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:50:56,147 [INFO]   [Page 5/10] Fetching...
+2026-04-21 15:50:59,754 [INFO]   [Page 5/10] 20 parsed
+2026-04-21 15:50:59,755 [ERROR] ❌ Save failed for TP-0ACA293E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,755 [ERROR] ❌ Save failed for TP-8ADABFC1: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,755 [ERROR] ❌ Save failed for TP-17CEB9BC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,756 [ERROR] ❌ Save failed for TP-912F909E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,756 [ERROR] ❌ Save failed for TP-FE2F22C2: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,756 [ERROR] ❌ Save failed for TP-6316B9AA: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,757 [ERROR] ❌ Save failed for TP-4ED5CB12: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,757 [ERROR] ❌ Save failed for TP-AD3A4089: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,758 [ERROR] ❌ Save failed for TP-F7066271: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,758 [ERROR] ❌ Save failed for TP-BDB22FCC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,758 [ERROR] ❌ Save failed for TP-CCC3CAC0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,758 [ERROR] ❌ Save failed for TP-379DBCC0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,758 [ERROR] ❌ Save failed for TP-65C13628: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,759 [ERROR] ❌ Save failed for TP-19775C8E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,759 [ERROR] ❌ Save failed for TP-EF540C27: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,759 [ERROR] ❌ Save failed for TP-701CB441: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,760 [ERROR] ❌ Save failed for TP-7387D100: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,760 [ERROR] ❌ Save failed for TP-B9DD8438: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,760 [ERROR] ❌ Save failed for TP-102BD297: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,760 [ERROR] ❌ Save failed for TP-594CAF5A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:50:59,760 [INFO]   [Page 5/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:51:02,762 [INFO]   [Page 6/10] Fetching...
+2026-04-21 15:51:06,039 [INFO]   [Page 6/10] 20 parsed
+2026-04-21 15:51:06,040 [ERROR] ❌ Save failed for TP-3066478D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,040 [ERROR] ❌ Save failed for TP-7B536471: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,040 [ERROR] ❌ Save failed for TP-4B57614D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,041 [ERROR] ❌ Save failed for TP-5035C92A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,041 [ERROR] ❌ Save failed for TP-09C9160F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,041 [ERROR] ❌ Save failed for TP-6E791AC9: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,041 [ERROR] ❌ Save failed for TP-267ECAB7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,041 [ERROR] ❌ Save failed for TP-6E424352: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,042 [ERROR] ❌ Save failed for TP-9CEE56A5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,042 [ERROR] ❌ Save failed for TP-37B29922: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,042 [ERROR] ❌ Save failed for TP-D526C189: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,042 [ERROR] ❌ Save failed for TP-A9DD7FEB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,042 [ERROR] ❌ Save failed for TP-3DEE7C28: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,043 [ERROR] ❌ Save failed for TP-D1FA205D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,043 [ERROR] ❌ Save failed for TP-D749ED3A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,043 [ERROR] ❌ Save failed for TP-467E8FF5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,043 [ERROR] ❌ Save failed for TP-2B983F98: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,044 [ERROR] ❌ Save failed for TP-0C874460: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,044 [ERROR] ❌ Save failed for TP-43A7A367: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,044 [ERROR] ❌ Save failed for TP-38D5DC5D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:06,044 [INFO]   [Page 6/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:51:09,048 [INFO]   [Page 7/10] Fetching...
+2026-04-21 15:51:12,068 [INFO]   [Page 7/10] 20 parsed
+2026-04-21 15:51:12,071 [ERROR] ❌ Save failed for TP-EA1018BA: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,071 [ERROR] ❌ Save failed for TP-FDE331A2: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,072 [ERROR] ❌ Save failed for TP-374FC49F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,072 [ERROR] ❌ Save failed for TP-1B851CA5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,072 [ERROR] ❌ Save failed for TP-FC6DD701: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,073 [ERROR] ❌ Save failed for TP-7FE4193B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,073 [ERROR] ❌ Save failed for TP-BA117796: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,073 [ERROR] ❌ Save failed for TP-8188FBCB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,073 [ERROR] ❌ Save failed for TP-53DF641B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,074 [ERROR] ❌ Save failed for TP-72AA8E47: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,074 [ERROR] ❌ Save failed for TP-6BABB6AC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,074 [ERROR] ❌ Save failed for TP-F9A5D13E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,074 [ERROR] ❌ Save failed for TP-6F35DCBF: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,074 [ERROR] ❌ Save failed for TP-61B057FA: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,075 [ERROR] ❌ Save failed for TP-E5F68A80: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,075 [ERROR] ❌ Save failed for TP-007C9E8B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,075 [ERROR] ❌ Save failed for TP-179005D6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,076 [ERROR] ❌ Save failed for TP-346C78A3: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,076 [ERROR] ❌ Save failed for TP-B818D181: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,076 [ERROR] ❌ Save failed for TP-1DB881EB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:12,076 [INFO]   [Page 7/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:51:15,077 [INFO]   [Page 8/10] Fetching...
+2026-04-21 15:51:18,665 [INFO]   [Page 8/10] 20 parsed
+2026-04-21 15:51:18,666 [ERROR] ❌ Save failed for TP-2C25256A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,666 [ERROR] ❌ Save failed for TP-919D0383: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,667 [ERROR] ❌ Save failed for TP-821D7DC6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,667 [ERROR] ❌ Save failed for TP-48B150B8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,667 [ERROR] ❌ Save failed for TP-FB2EE041: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,668 [ERROR] ❌ Save failed for TP-AB05016D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,668 [ERROR] ❌ Save failed for TP-9406D70C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,668 [ERROR] ❌ Save failed for TP-E4EA84B9: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,668 [ERROR] ❌ Save failed for TP-F3939BCD: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,668 [ERROR] ❌ Save failed for TP-CD1EF506: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,669 [ERROR] ❌ Save failed for TP-D2EF8FF5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,669 [ERROR] ❌ Save failed for TP-E04BC213: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,669 [ERROR] ❌ Save failed for TP-81EDAFF9: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,669 [ERROR] ❌ Save failed for TP-42B1A77F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,669 [ERROR] ❌ Save failed for TP-07EA6DFD: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,670 [ERROR] ❌ Save failed for TP-93B8786C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,671 [ERROR] ❌ Save failed for TP-46514A48: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,671 [ERROR] ❌ Save failed for TP-1F86985F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,671 [ERROR] ❌ Save failed for TP-BA713A97: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,672 [ERROR] ❌ Save failed for TP-12844CBC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:18,672 [INFO]   [Page 8/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:51:21,676 [INFO]   [Page 9/10] Fetching...
+2026-04-21 15:51:24,734 [INFO]   [Page 9/10] 20 parsed
+2026-04-21 15:51:24,736 [ERROR] ❌ Save failed for TP-569CFD89: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,736 [ERROR] ❌ Save failed for TP-DD90FFA1: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,736 [ERROR] ❌ Save failed for TP-0B4C18B8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,737 [ERROR] ❌ Save failed for TP-D8B81A8B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,737 [ERROR] ❌ Save failed for TP-45449636: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,737 [ERROR] ❌ Save failed for TP-EB7E61BD: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,737 [ERROR] ❌ Save failed for TP-6532F218: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,738 [ERROR] ❌ Save failed for TP-41A3A6FC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,738 [ERROR] ❌ Save failed for TP-1AFCC942: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,739 [ERROR] ❌ Save failed for TP-D14A0ACB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,739 [ERROR] ❌ Save failed for TP-973733DF: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,739 [ERROR] ❌ Save failed for TP-9A7BF128: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,739 [ERROR] ❌ Save failed for TP-89FA1485: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,740 [ERROR] ❌ Save failed for TP-E5E6130D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,740 [ERROR] ❌ Save failed for TP-2640F97E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,740 [ERROR] ❌ Save failed for TP-52511F1A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,741 [ERROR] ❌ Save failed for TP-9F1D17A3: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,741 [ERROR] ❌ Save failed for TP-5A902423: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,741 [ERROR] ❌ Save failed for TP-8C114F31: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,741 [ERROR] ❌ Save failed for TP-3A232EE1: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:24,741 [INFO]   [Page 9/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:51:27,744 [INFO]   [Page 10/10] Fetching...
+2026-04-21 15:51:30,989 [INFO]   [Page 10/10] 20 parsed
+2026-04-21 15:51:30,990 [ERROR] ❌ Save failed for TP-C0A45274: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,990 [ERROR] ❌ Save failed for TP-E9174D28: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,990 [ERROR] ❌ Save failed for TP-F9BCBFAB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,990 [ERROR] ❌ Save failed for TP-E35CAE3F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,991 [ERROR] ❌ Save failed for TP-2FD3B78E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,991 [ERROR] ❌ Save failed for TP-BB775BDE: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,991 [ERROR] ❌ Save failed for TP-F1A36F6E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,992 [ERROR] ❌ Save failed for TP-0D28C3EC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,992 [ERROR] ❌ Save failed for TP-5CD62976: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,992 [ERROR] ❌ Save failed for TP-776D19B6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,993 [ERROR] ❌ Save failed for TP-F5B4FEA5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,993 [ERROR] ❌ Save failed for TP-87C9646D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,994 [ERROR] ❌ Save failed for TP-CBA38502: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,994 [ERROR] ❌ Save failed for TP-C1E4BE78: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,994 [ERROR] ❌ Save failed for TP-FF789889: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,994 [ERROR] ❌ Save failed for TP-DE7EA15A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,995 [ERROR] ❌ Save failed for TP-E7067D43: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,995 [ERROR] ❌ Save failed for TP-B4DC5E9D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,995 [ERROR] ❌ Save failed for TP-853EFC27: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,996 [ERROR] ❌ Save failed for TP-F40F9554: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:51:30,996 [INFO]   [Page 10/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:51:34,069 [ERROR]   Rating breakdown failed: column "source_url" does not exist
+LINE 4:             WHERE source_url LIKE '%www.britishairways.com%'...
+                          ^
+
+2026-04-21 15:51:34,070 [INFO] 
+============================================================
+2026-04-21 15:51:34,070 [INFO]   🕸️  SCRAPER COMPLETE
+2026-04-21 15:51:34,070 [INFO] ============================================================
+2026-04-21 15:51:34,070 [INFO]   ✅ New saved   : 0
+2026-04-21 15:51:34,070 [INFO]   ⏭️  Duplicates  : 200
+2026-04-21 15:51:34,070 [INFO]   ⏱️  Total time  : 60902ms
+2026-04-21 15:51:34,070 [INFO]   📦 Total in DB : 5
+2026-04-21 15:51:34,071 [INFO] 
+  BY PLATFORM:
+2026-04-21 15:51:34,071 [INFO]     Trustpilot           █████ (5)
+2026-04-21 15:51:34,071 [INFO] 
+  BY RATING:
+2026-04-21 15:51:34,071 [INFO]     5★  █ (1)
+2026-04-21 15:51:34,071 [INFO]     4★  █ (1)
+2026-04-21 15:51:34,071 [INFO]     2★  ██ (2)
+2026-04-21 15:51:34,071 [INFO]     1★  █ (1)
+2026-04-21 15:51:34,071 [INFO] 
+  ➡️  Next step → Intent Agent will classify new reviews automatically
+2026-04-21 15:51:34,071 [INFO]   📄 Log saved  → scraper_agent.log
+2026-04-21 15:51:34,071 [INFO] ============================================================
+
+2026-04-21 15:52:30,728 [INFO] 🔌 Initializing scraper DB connection pool...
+2026-04-21 15:52:30,755 [INFO] ✅ Trustpilot reviews table ready
+2026-04-21 15:52:30,755 [INFO] 🕸️  Trustpilot Scraper Agent Starting (Playwright)...
+2026-04-21 15:52:30,755 [INFO]    Mode      : Config ([('Britishairways', 'www.britishairways.com')])
+2026-04-21 15:52:30,755 [INFO]    Database  : ccms
+2026-04-21 15:52:30,755 [INFO]    Companies : 1
+2026-04-21 15:52:30,755 [INFO]    Max pages : 10
+2026-04-21 15:52:30,755 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:52:30,755 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-21 15:52:30,755 [INFO]   🏢 Company : Britishairways
+2026-04-21 15:52:30,755 [INFO]   🌐 URL     : https://www.trustpilot.com/review/www.britishairways.com
+2026-04-21 15:52:30,755 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:52:31,438 [INFO]   [Page 1] Fetching with Playwright browser...
+2026-04-21 15:52:34,489 [INFO]    📊 Found 15,373 total reviews → scraping 10 pages (max=10)
+2026-04-21 15:52:34,513 [INFO]   [Page 1] 20 reviews parsed
+2026-04-21 15:52:34,515 [ERROR] ❌ Save failed for TP-972DAB40: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,515 [ERROR] ❌ Save failed for TP-9E974DB8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,515 [ERROR] ❌ Save failed for TP-487BB2E8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,516 [ERROR] ❌ Save failed for TP-5C777ECF: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,516 [ERROR] ❌ Save failed for TP-0B2B2870: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,516 [ERROR] ❌ Save failed for TP-FF3CA0FD: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,517 [ERROR] ❌ Save failed for TP-88FCBE7A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,517 [ERROR] ❌ Save failed for TP-839C2E39: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,517 [ERROR] ❌ Save failed for TP-B022BA34: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,517 [ERROR] ❌ Save failed for TP-3713FA46: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,517 [ERROR] ❌ Save failed for TP-F47938A0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,518 [ERROR] ❌ Save failed for TP-E79DBB4A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,518 [ERROR] ❌ Save failed for TP-90DB57DA: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,518 [ERROR] ❌ Save failed for TP-82C835CC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,519 [ERROR] ❌ Save failed for TP-6A1A072E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,519 [ERROR] ❌ Save failed for TP-109F329C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,519 [ERROR] ❌ Save failed for TP-F4F2AAE3: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,519 [ERROR] ❌ Save failed for TP-1E10C491: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,520 [ERROR] ❌ Save failed for TP-1541EDFC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,520 [ERROR] ❌ Save failed for TP-2324AD5E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:34,520 [INFO]   [Page 1] ✅ 0 saved  ⏭️  20 duplicates
+2026-04-21 15:52:34,520 [INFO]   [Page 2/10] Fetching...
+2026-04-21 15:52:37,328 [INFO]   [Page 2/10] 20 parsed
+2026-04-21 15:52:37,329 [ERROR] ❌ Save failed for TP-C8F4E0B8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,329 [ERROR] ❌ Save failed for TP-3B5B8225: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,330 [ERROR] ❌ Save failed for TP-EA2D986F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,330 [ERROR] ❌ Save failed for TP-2EE16BAB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,330 [ERROR] ❌ Save failed for TP-6E91821F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,331 [ERROR] ❌ Save failed for TP-0FD423D4: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,331 [ERROR] ❌ Save failed for TP-FB532295: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,331 [ERROR] ❌ Save failed for TP-F0E20DC4: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,332 [ERROR] ❌ Save failed for TP-8760FCE1: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,332 [ERROR] ❌ Save failed for TP-61E308CD: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,332 [ERROR] ❌ Save failed for TP-4501B87A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,333 [ERROR] ❌ Save failed for TP-A9B5054A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,333 [ERROR] ❌ Save failed for TP-AE785BE2: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,333 [ERROR] ❌ Save failed for TP-3ECC2322: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,334 [ERROR] ❌ Save failed for TP-A3D4FA14: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,334 [ERROR] ❌ Save failed for TP-4A8F167B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,334 [ERROR] ❌ Save failed for TP-3F41ED71: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,334 [ERROR] ❌ Save failed for TP-E8103EC0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,335 [ERROR] ❌ Save failed for TP-D10034AB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,335 [ERROR] ❌ Save failed for TP-ED12FD79: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:37,335 [INFO]   [Page 2/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:52:40,340 [INFO]   [Page 3/10] Fetching...
+2026-04-21 15:52:42,935 [INFO]   [Page 3/10] 20 parsed
+2026-04-21 15:52:42,937 [ERROR] ❌ Save failed for TP-6C0D8734: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,938 [ERROR] ❌ Save failed for TP-ED4C0B78: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,938 [ERROR] ❌ Save failed for TP-37BF8FB8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,938 [ERROR] ❌ Save failed for TP-7B6864BA: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,938 [ERROR] ❌ Save failed for TP-07F96432: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,939 [ERROR] ❌ Save failed for TP-F0248945: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,939 [ERROR] ❌ Save failed for TP-9F2D7234: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,939 [ERROR] ❌ Save failed for TP-3B8E6C83: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,940 [ERROR] ❌ Save failed for TP-9AFCFEED: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,940 [ERROR] ❌ Save failed for TP-CFE40FC0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,940 [ERROR] ❌ Save failed for TP-40BB1756: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,940 [ERROR] ❌ Save failed for TP-BA11D4C7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,940 [ERROR] ❌ Save failed for TP-2F85FA89: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,941 [ERROR] ❌ Save failed for TP-D62851D0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,941 [ERROR] ❌ Save failed for TP-7766B259: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,941 [ERROR] ❌ Save failed for TP-CFEE1FF4: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,941 [ERROR] ❌ Save failed for TP-63DD16C5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,942 [ERROR] ❌ Save failed for TP-7380C899: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,942 [ERROR] ❌ Save failed for TP-B90380C6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,942 [ERROR] ❌ Save failed for TP-CDEB791D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:42,942 [INFO]   [Page 3/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:52:45,947 [INFO]   [Page 4/10] Fetching...
+2026-04-21 15:52:48,421 [INFO]   [Page 4/10] 20 parsed
+2026-04-21 15:52:48,423 [ERROR] ❌ Save failed for TP-ABF66611: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,424 [ERROR] ❌ Save failed for TP-A0596760: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,424 [ERROR] ❌ Save failed for TP-EE3F7EE8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,424 [ERROR] ❌ Save failed for TP-9CF58456: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,424 [ERROR] ❌ Save failed for TP-55685A37: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,425 [ERROR] ❌ Save failed for TP-F7388964: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,425 [ERROR] ❌ Save failed for TP-27C4D883: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,425 [ERROR] ❌ Save failed for TP-C6501B15: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,425 [ERROR] ❌ Save failed for TP-0943F5D1: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,425 [ERROR] ❌ Save failed for TP-8C7CED1F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,426 [ERROR] ❌ Save failed for TP-119FDAA6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,426 [ERROR] ❌ Save failed for TP-5239D777: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,426 [ERROR] ❌ Save failed for TP-5EA80EB3: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,426 [ERROR] ❌ Save failed for TP-47F0CBB4: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,426 [ERROR] ❌ Save failed for TP-99F115B6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,427 [ERROR] ❌ Save failed for TP-2064FD89: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,427 [ERROR] ❌ Save failed for TP-74CFDA48: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,427 [ERROR] ❌ Save failed for TP-90003336: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,427 [ERROR] ❌ Save failed for TP-E772AD0C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,428 [ERROR] ❌ Save failed for TP-881599C7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:48,428 [INFO]   [Page 4/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:52:51,428 [INFO]   [Page 5/10] Fetching...
+2026-04-21 15:52:54,029 [INFO]   [Page 5/10] 20 parsed
+2026-04-21 15:52:54,031 [ERROR] ❌ Save failed for TP-F4EA9008: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,032 [ERROR] ❌ Save failed for TP-205578DC: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,032 [ERROR] ❌ Save failed for TP-E79A5576: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,033 [ERROR] ❌ Save failed for TP-B4F6AD9E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,033 [ERROR] ❌ Save failed for TP-923193C3: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,033 [ERROR] ❌ Save failed for TP-79C9E15E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,034 [ERROR] ❌ Save failed for TP-02F72E1B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,034 [ERROR] ❌ Save failed for TP-6B47D189: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,034 [ERROR] ❌ Save failed for TP-0FD39883: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,034 [ERROR] ❌ Save failed for TP-FD15DEFA: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,035 [ERROR] ❌ Save failed for TP-33733485: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,035 [ERROR] ❌ Save failed for TP-A80FF672: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,036 [ERROR] ❌ Save failed for TP-14397484: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,036 [ERROR] ❌ Save failed for TP-783CBA10: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,036 [ERROR] ❌ Save failed for TP-CEA046B9: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,037 [ERROR] ❌ Save failed for TP-C86A7313: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,037 [ERROR] ❌ Save failed for TP-D09F0BAB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,037 [ERROR] ❌ Save failed for TP-A20CA444: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,038 [ERROR] ❌ Save failed for TP-AD14D1A1: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,038 [ERROR] ❌ Save failed for TP-DF85F770: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:54,038 [INFO]   [Page 5/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:52:57,041 [INFO]   [Page 6/10] Fetching...
+2026-04-21 15:52:59,561 [INFO]   [Page 6/10] 20 parsed
+2026-04-21 15:52:59,564 [ERROR] ❌ Save failed for TP-CFDACEDD: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,564 [ERROR] ❌ Save failed for TP-FCC0E1FD: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,565 [ERROR] ❌ Save failed for TP-13669563: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,565 [ERROR] ❌ Save failed for TP-CCB7CEE1: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,565 [ERROR] ❌ Save failed for TP-E24375E3: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,565 [ERROR] ❌ Save failed for TP-009BDA9C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,566 [ERROR] ❌ Save failed for TP-7A42CDA6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,566 [ERROR] ❌ Save failed for TP-A11BE796: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,567 [ERROR] ❌ Save failed for TP-8C625296: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,567 [ERROR] ❌ Save failed for TP-9EB44BD5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,567 [ERROR] ❌ Save failed for TP-375BD084: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,567 [ERROR] ❌ Save failed for TP-24CF22DD: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,567 [ERROR] ❌ Save failed for TP-17292B02: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,568 [ERROR] ❌ Save failed for TP-28BFFE1B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,568 [ERROR] ❌ Save failed for TP-07A1BA42: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,568 [ERROR] ❌ Save failed for TP-D3EAEB9F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,568 [ERROR] ❌ Save failed for TP-E8BCFCD5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,569 [ERROR] ❌ Save failed for TP-58E232D3: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,569 [ERROR] ❌ Save failed for TP-661BE8A2: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,569 [ERROR] ❌ Save failed for TP-1B3CF610: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:52:59,569 [INFO]   [Page 6/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:53:02,569 [INFO]   [Page 7/10] Fetching...
+2026-04-21 15:53:05,018 [INFO]   [Page 7/10] 20 parsed
+2026-04-21 15:53:05,020 [ERROR] ❌ Save failed for TP-9ABE07F0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,021 [ERROR] ❌ Save failed for TP-A5B27655: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,021 [ERROR] ❌ Save failed for TP-E9DC52D0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,022 [ERROR] ❌ Save failed for TP-91579EA2: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,022 [ERROR] ❌ Save failed for TP-69B13777: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,022 [ERROR] ❌ Save failed for TP-90C85B27: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,023 [ERROR] ❌ Save failed for TP-DF602BE7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,023 [ERROR] ❌ Save failed for TP-E9472421: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,023 [ERROR] ❌ Save failed for TP-ED5914C0: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,024 [ERROR] ❌ Save failed for TP-DD98B646: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,024 [ERROR] ❌ Save failed for TP-ADD381CB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,024 [ERROR] ❌ Save failed for TP-44E6C77D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,024 [ERROR] ❌ Save failed for TP-4FF59326: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,025 [ERROR] ❌ Save failed for TP-1384C34B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,025 [ERROR] ❌ Save failed for TP-83BFBDF4: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,025 [ERROR] ❌ Save failed for TP-CAF0FE19: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,025 [ERROR] ❌ Save failed for TP-ECC4CE8D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,025 [ERROR] ❌ Save failed for TP-4ABF7F9C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,026 [ERROR] ❌ Save failed for TP-7E177DD6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,026 [ERROR] ❌ Save failed for TP-9B6C1E1F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:05,026 [INFO]   [Page 7/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:53:08,031 [INFO]   [Page 8/10] Fetching...
+2026-04-21 15:53:10,670 [INFO]   [Page 8/10] 20 parsed
+2026-04-21 15:53:10,673 [ERROR] ❌ Save failed for TP-E4E85287: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,673 [ERROR] ❌ Save failed for TP-3B318A21: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,674 [ERROR] ❌ Save failed for TP-5155BF8F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,674 [ERROR] ❌ Save failed for TP-B9A9FF8A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,674 [ERROR] ❌ Save failed for TP-9A5C57AB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,675 [ERROR] ❌ Save failed for TP-136AF1CD: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,675 [ERROR] ❌ Save failed for TP-BE75DE97: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,675 [ERROR] ❌ Save failed for TP-8FA8EC0B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,675 [ERROR] ❌ Save failed for TP-7A0F741B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,675 [ERROR] ❌ Save failed for TP-AF97A98C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,676 [ERROR] ❌ Save failed for TP-64E2F9BF: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,676 [ERROR] ❌ Save failed for TP-A0039C6F: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,676 [ERROR] ❌ Save failed for TP-EF944A52: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,676 [ERROR] ❌ Save failed for TP-45743B24: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,676 [ERROR] ❌ Save failed for TP-FF8D2739: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,677 [ERROR] ❌ Save failed for TP-8501E590: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,677 [ERROR] ❌ Save failed for TP-12756709: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,677 [ERROR] ❌ Save failed for TP-C269A56A: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,677 [ERROR] ❌ Save failed for TP-112E1B76: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,678 [ERROR] ❌ Save failed for TP-AFA2C4E6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:10,678 [INFO]   [Page 8/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:53:13,681 [INFO]   [Page 9/10] Fetching...
+2026-04-21 15:53:16,293 [INFO]   [Page 9/10] 20 parsed
+2026-04-21 15:53:16,293 [ERROR] ❌ Save failed for TP-5BACE193: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,293 [ERROR] ❌ Save failed for TP-7108EAB8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,294 [ERROR] ❌ Save failed for TP-575BF1FA: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,294 [ERROR] ❌ Save failed for TP-DCB6C19E: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,294 [ERROR] ❌ Save failed for TP-0BC5F819: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,294 [ERROR] ❌ Save failed for TP-9327DB6B: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,295 [ERROR] ❌ Save failed for TP-045CAFFB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,295 [ERROR] ❌ Save failed for TP-58535804: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,295 [ERROR] ❌ Save failed for TP-D45A35A2: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,296 [ERROR] ❌ Save failed for TP-68F47DF6: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,296 [ERROR] ❌ Save failed for TP-6EC3DE31: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,296 [ERROR] ❌ Save failed for TP-B06F4599: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,297 [ERROR] ❌ Save failed for TP-57A72436: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,297 [ERROR] ❌ Save failed for TP-93277171: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,297 [ERROR] ❌ Save failed for TP-7ED8FBCE: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,297 [ERROR] ❌ Save failed for TP-4B5B632D: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,298 [ERROR] ❌ Save failed for TP-F94606F8: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,298 [ERROR] ❌ Save failed for TP-4DB97A99: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,298 [ERROR] ❌ Save failed for TP-04E274F7: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,298 [ERROR] ❌ Save failed for TP-37C8294C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:16,298 [INFO]   [Page 9/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:53:19,300 [INFO]   [Page 10/10] Fetching...
+2026-04-21 15:53:21,722 [INFO]   [Page 10/10] 20 parsed
+2026-04-21 15:53:21,722 [ERROR] ❌ Save failed for TP-5166AA90: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,723 [ERROR] ❌ Save failed for TP-4E859ED5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,723 [ERROR] ❌ Save failed for TP-35A13E08: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,723 [ERROR] ❌ Save failed for TP-60645780: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,723 [ERROR] ❌ Save failed for TP-40AD807C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,724 [ERROR] ❌ Save failed for TP-10661ED2: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,724 [ERROR] ❌ Save failed for TP-7AE65FA5: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,724 [ERROR] ❌ Save failed for TP-1F9C7FCB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,724 [ERROR] ❌ Save failed for TP-989BF159: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,724 [ERROR] ❌ Save failed for TP-B3D38D1C: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,725 [ERROR] ❌ Save failed for TP-C012D629: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,725 [ERROR] ❌ Save failed for TP-29FE35AE: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,725 [ERROR] ❌ Save failed for TP-EFD1A2DB: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,725 [ERROR] ❌ Save failed for TP-549DF933: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,725 [ERROR] ❌ Save failed for TP-89666A98: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,726 [ERROR] ❌ Save failed for TP-60ED8012: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,726 [ERROR] ❌ Save failed for TP-0EDEEC97: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,726 [ERROR] ❌ Save failed for TP-972B3C65: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,727 [ERROR] ❌ Save failed for TP-2CBBC683: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,727 [ERROR] ❌ Save failed for TP-9AE925C4: column "customer_name" of relation "trustpilot_reviews" does not exist
+LINE 3:                 complaint_id, customer_name, subject,
+                                      ^
+
+2026-04-21 15:53:21,727 [INFO]   [Page 10/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:53:24,796 [ERROR]   Rating breakdown failed: column "source_url" does not exist
+LINE 4:             WHERE source_url LIKE '%www.britishairways.com%'...
+                          ^
+
+2026-04-21 15:53:24,796 [INFO] 
+============================================================
+2026-04-21 15:53:24,796 [INFO]   🕸️  SCRAPER COMPLETE
+2026-04-21 15:53:24,796 [INFO] ============================================================
+2026-04-21 15:53:24,796 [INFO]   ✅ New saved   : 0
+2026-04-21 15:53:24,796 [INFO]   ⏭️  Duplicates  : 200
+2026-04-21 15:53:24,796 [INFO]   ⏱️  Total time  : 54041ms
+2026-04-21 15:53:24,797 [INFO]   📦 Total in DB : 0
+2026-04-21 15:53:24,797 [INFO] 
+  ➡️  Next step → Intent Agent will classify new reviews automatically
+2026-04-21 15:53:24,797 [INFO]   📄 Log saved  → scraper_agent.log
+2026-04-21 15:53:24,798 [INFO] ============================================================
+
+2026-04-21 15:55:09,176 [INFO] 🔌 Initializing scraper DB connection pool...
+2026-04-21 15:55:09,320 [INFO] ✅ Trustpilot reviews table ready
+2026-04-21 15:55:09,321 [INFO] 🕸️  Trustpilot Scraper Agent Starting (Playwright)...
+2026-04-21 15:55:09,321 [INFO]    Mode      : Config ([('Britishairways', 'www.britishairways.com')])
+2026-04-21 15:55:09,321 [INFO]    Database  : ccms
+2026-04-21 15:55:09,321 [INFO]    Companies : 1
+2026-04-21 15:55:09,321 [INFO]    Max pages : 10
+2026-04-21 15:55:09,321 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:55:09,321 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-21 15:55:09,321 [INFO]   🏢 Company : Britishairways
+2026-04-21 15:55:09,321 [INFO]   🌐 URL     : https://www.trustpilot.com/review/www.britishairways.com
+2026-04-21 15:55:09,321 [INFO] ────────────────────────────────────────────────────────────
+2026-04-21 15:55:10,076 [INFO]   [Page 1] Fetching with Playwright browser...
+2026-04-21 15:55:13,210 [INFO]    📊 Found 15,373 total reviews → scraping 10 pages (max=10)
+2026-04-21 15:55:13,235 [INFO]   [Page 1] 20 reviews parsed
+2026-04-21 15:55:13,237 [ERROR] ❌ Save failed for TP-6626C4BF: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,237 [ERROR] ❌ Save failed for TP-061BD872: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,238 [ERROR] ❌ Save failed for TP-9E151699: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,238 [ERROR] ❌ Save failed for TP-61B7E39A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,238 [ERROR] ❌ Save failed for TP-66B97E0B: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,238 [ERROR] ❌ Save failed for TP-236499DA: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,239 [ERROR] ❌ Save failed for TP-D3AC8C59: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,239 [ERROR] ❌ Save failed for TP-534377BF: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,240 [ERROR] ❌ Save failed for TP-CC78BE45: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,240 [ERROR] ❌ Save failed for TP-F2A5B068: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,240 [ERROR] ❌ Save failed for TP-71F82C8C: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,240 [ERROR] ❌ Save failed for TP-E6E8FBC9: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,241 [ERROR] ❌ Save failed for TP-2C6754CF: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,241 [ERROR] ❌ Save failed for TP-B5182C1B: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,241 [ERROR] ❌ Save failed for TP-675548EA: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,241 [ERROR] ❌ Save failed for TP-DA5AF1AD: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,241 [ERROR] ❌ Save failed for TP-0620CC7A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,242 [ERROR] ❌ Save failed for TP-7AC0FB46: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,242 [ERROR] ❌ Save failed for TP-4708FE9E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,242 [ERROR] ❌ Save failed for TP-FA3DC46F: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:13,242 [INFO]   [Page 1] ✅ 0 saved  ⏭️  20 duplicates
+2026-04-21 15:55:13,242 [INFO]   [Page 2/10] Fetching...
+2026-04-21 15:55:15,899 [INFO]   [Page 2/10] 20 parsed
+2026-04-21 15:55:15,900 [ERROR] ❌ Save failed for TP-35A8E8E0: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,900 [ERROR] ❌ Save failed for TP-A7990C54: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,901 [ERROR] ❌ Save failed for TP-4BC6376E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,901 [ERROR] ❌ Save failed for TP-AE54BA84: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,901 [ERROR] ❌ Save failed for TP-8C408176: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,902 [ERROR] ❌ Save failed for TP-C1895DB9: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,902 [ERROR] ❌ Save failed for TP-8C08ABE9: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,902 [ERROR] ❌ Save failed for TP-5133BF7A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,903 [ERROR] ❌ Save failed for TP-CBAD3B19: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,903 [ERROR] ❌ Save failed for TP-EC08B86F: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,903 [ERROR] ❌ Save failed for TP-BCC52063: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,904 [ERROR] ❌ Save failed for TP-BCA3C622: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,904 [ERROR] ❌ Save failed for TP-EB791DE9: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,904 [ERROR] ❌ Save failed for TP-00063316: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,904 [ERROR] ❌ Save failed for TP-D2EC79C0: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,905 [ERROR] ❌ Save failed for TP-9AC99F4A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,905 [ERROR] ❌ Save failed for TP-DCA7644D: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,905 [ERROR] ❌ Save failed for TP-324EB3D4: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,905 [ERROR] ❌ Save failed for TP-2DCC6DDE: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,906 [ERROR] ❌ Save failed for TP-293BEE7E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:15,906 [INFO]   [Page 2/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:55:18,906 [INFO]   [Page 3/10] Fetching...
+2026-04-21 15:55:21,452 [INFO]   [Page 3/10] 20 parsed
+2026-04-21 15:55:21,456 [ERROR] ❌ Save failed for TP-97D753D6: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,457 [ERROR] ❌ Save failed for TP-E7195491: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,457 [ERROR] ❌ Save failed for TP-000AA69C: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,457 [ERROR] ❌ Save failed for TP-9826CCB6: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,457 [ERROR] ❌ Save failed for TP-CD19CDDF: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,458 [ERROR] ❌ Save failed for TP-D93E6C7A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,458 [ERROR] ❌ Save failed for TP-17E3BADB: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,458 [ERROR] ❌ Save failed for TP-E558058C: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,458 [ERROR] ❌ Save failed for TP-2904860A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,459 [ERROR] ❌ Save failed for TP-65CC5BD2: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,459 [ERROR] ❌ Save failed for TP-A061B8C0: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,459 [ERROR] ❌ Save failed for TP-FB27E8DF: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,459 [ERROR] ❌ Save failed for TP-D393DDEE: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,460 [ERROR] ❌ Save failed for TP-846BB82B: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,460 [ERROR] ❌ Save failed for TP-6FE5443D: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,460 [ERROR] ❌ Save failed for TP-37D5CFB1: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,460 [ERROR] ❌ Save failed for TP-16A7EBA3: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,460 [ERROR] ❌ Save failed for TP-14221BD6: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,460 [ERROR] ❌ Save failed for TP-AA1BE7DA: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,461 [ERROR] ❌ Save failed for TP-71CB9D0A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:21,461 [INFO]   [Page 3/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:55:24,466 [INFO]   [Page 4/10] Fetching...
+2026-04-21 15:55:27,275 [INFO]   [Page 4/10] 20 parsed
+2026-04-21 15:55:27,278 [ERROR] ❌ Save failed for TP-D68CF838: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,278 [ERROR] ❌ Save failed for TP-184299CC: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,279 [ERROR] ❌ Save failed for TP-C0B985A8: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,279 [ERROR] ❌ Save failed for TP-E1055A5E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,280 [ERROR] ❌ Save failed for TP-E43A8E15: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,280 [ERROR] ❌ Save failed for TP-5B900545: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,280 [ERROR] ❌ Save failed for TP-4393EA8E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,280 [ERROR] ❌ Save failed for TP-1564796E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,280 [ERROR] ❌ Save failed for TP-9B4F8840: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,281 [ERROR] ❌ Save failed for TP-C6B28585: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,281 [ERROR] ❌ Save failed for TP-C2D3A219: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,281 [ERROR] ❌ Save failed for TP-5DD8BA1A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,281 [ERROR] ❌ Save failed for TP-C4404885: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,282 [ERROR] ❌ Save failed for TP-C689371E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,282 [ERROR] ❌ Save failed for TP-AD64B078: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,282 [ERROR] ❌ Save failed for TP-58245F14: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,283 [ERROR] ❌ Save failed for TP-7336A797: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,283 [ERROR] ❌ Save failed for TP-1F25B2A0: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,283 [ERROR] ❌ Save failed for TP-C516A189: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,283 [ERROR] ❌ Save failed for TP-ED264160: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:27,283 [INFO]   [Page 4/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:55:30,285 [INFO]   [Page 5/10] Fetching...
+2026-04-21 15:55:32,846 [INFO]   [Page 5/10] 20 parsed
+2026-04-21 15:55:32,848 [ERROR] ❌ Save failed for TP-A22380B1: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,848 [ERROR] ❌ Save failed for TP-E7E569D1: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,848 [ERROR] ❌ Save failed for TP-DBB9948E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,848 [ERROR] ❌ Save failed for TP-E3361D4A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,849 [ERROR] ❌ Save failed for TP-1244F4B0: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,849 [ERROR] ❌ Save failed for TP-2390B33F: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,849 [ERROR] ❌ Save failed for TP-2A9D1D95: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,850 [ERROR] ❌ Save failed for TP-A57774E0: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,850 [ERROR] ❌ Save failed for TP-0587249B: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,850 [ERROR] ❌ Save failed for TP-B5AA4A3F: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,850 [ERROR] ❌ Save failed for TP-B530FF03: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,850 [ERROR] ❌ Save failed for TP-9B3C5B1C: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,851 [ERROR] ❌ Save failed for TP-1B5F305F: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,851 [ERROR] ❌ Save failed for TP-B20B542E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,851 [ERROR] ❌ Save failed for TP-162508C5: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,851 [ERROR] ❌ Save failed for TP-7F3F1A35: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,852 [ERROR] ❌ Save failed for TP-E01F3EDC: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,852 [ERROR] ❌ Save failed for TP-906CF548: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,852 [ERROR] ❌ Save failed for TP-82C78AD5: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,853 [ERROR] ❌ Save failed for TP-0C510E79: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:32,853 [INFO]   [Page 5/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:55:35,858 [INFO]   [Page 6/10] Fetching...
+2026-04-21 15:55:38,336 [INFO]   [Page 6/10] 20 parsed
+2026-04-21 15:55:38,338 [ERROR] ❌ Save failed for TP-8C3836E3: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,338 [ERROR] ❌ Save failed for TP-E9635836: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,339 [ERROR] ❌ Save failed for TP-98C77B37: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,339 [ERROR] ❌ Save failed for TP-F65A27EA: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,339 [ERROR] ❌ Save failed for TP-06202C30: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,339 [ERROR] ❌ Save failed for TP-CC79F63C: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,340 [ERROR] ❌ Save failed for TP-60462F68: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,340 [ERROR] ❌ Save failed for TP-48307937: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,340 [ERROR] ❌ Save failed for TP-AE6F1CB7: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,340 [ERROR] ❌ Save failed for TP-2206B454: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,341 [ERROR] ❌ Save failed for TP-462F0868: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,341 [ERROR] ❌ Save failed for TP-4D7430C0: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,341 [ERROR] ❌ Save failed for TP-4C066715: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,341 [ERROR] ❌ Save failed for TP-662D748F: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,342 [ERROR] ❌ Save failed for TP-4D5841FC: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,342 [ERROR] ❌ Save failed for TP-BEF1FD30: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,342 [ERROR] ❌ Save failed for TP-D7DA76F5: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,342 [ERROR] ❌ Save failed for TP-7519424E: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,343 [ERROR] ❌ Save failed for TP-C0588372: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,343 [ERROR] ❌ Save failed for TP-E3B1CAA7: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:38,343 [INFO]   [Page 6/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:55:41,344 [INFO]   [Page 7/10] Fetching...
+2026-04-21 15:55:43,848 [INFO]   [Page 7/10] 20 parsed
+2026-04-21 15:55:43,850 [ERROR] ❌ Save failed for TP-7251ABE7: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,851 [ERROR] ❌ Save failed for TP-B5E0466A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,851 [ERROR] ❌ Save failed for TP-725A102A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,852 [ERROR] ❌ Save failed for TP-E66BCCB2: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,852 [ERROR] ❌ Save failed for TP-1D9665B7: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,852 [ERROR] ❌ Save failed for TP-BE0C1543: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,853 [ERROR] ❌ Save failed for TP-D5B7F602: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,853 [ERROR] ❌ Save failed for TP-2B71551C: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,853 [ERROR] ❌ Save failed for TP-5971C9F1: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,854 [ERROR] ❌ Save failed for TP-754F7449: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,854 [ERROR] ❌ Save failed for TP-21AE77FD: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,855 [ERROR] ❌ Save failed for TP-E0A178BD: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,855 [ERROR] ❌ Save failed for TP-E986E802: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,856 [ERROR] ❌ Save failed for TP-6233428D: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,856 [ERROR] ❌ Save failed for TP-68979773: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,856 [ERROR] ❌ Save failed for TP-D1A8A69F: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,857 [ERROR] ❌ Save failed for TP-E5C370C9: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,857 [ERROR] ❌ Save failed for TP-BA8F38E1: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,857 [ERROR] ❌ Save failed for TP-C2C4A493: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,858 [ERROR] ❌ Save failed for TP-981F5958: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:43,858 [INFO]   [Page 7/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:55:46,862 [INFO]   [Page 8/10] Fetching...
+2026-04-21 15:55:49,319 [INFO]   [Page 8/10] 20 parsed
+2026-04-21 15:55:49,320 [ERROR] ❌ Save failed for TP-3AF77C46: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,320 [ERROR] ❌ Save failed for TP-BF49A40A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,321 [ERROR] ❌ Save failed for TP-9CDD5139: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,321 [ERROR] ❌ Save failed for TP-C3C6E20C: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,322 [ERROR] ❌ Save failed for TP-65D52071: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,322 [ERROR] ❌ Save failed for TP-17B9F7B5: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,322 [ERROR] ❌ Save failed for TP-0D538B3B: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,323 [ERROR] ❌ Save failed for TP-E14E929D: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,323 [ERROR] ❌ Save failed for TP-726F23ED: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,323 [ERROR] ❌ Save failed for TP-113814C2: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,323 [ERROR] ❌ Save failed for TP-EEE07BA2: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,324 [ERROR] ❌ Save failed for TP-75EF3F2B: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,324 [ERROR] ❌ Save failed for TP-3BE31ABF: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,325 [ERROR] ❌ Save failed for TP-560AE777: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,325 [ERROR] ❌ Save failed for TP-1C780EE4: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,325 [ERROR] ❌ Save failed for TP-D0B91DA8: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,325 [ERROR] ❌ Save failed for TP-BBFC84AF: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,326 [ERROR] ❌ Save failed for TP-2E2F6EB8: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,326 [ERROR] ❌ Save failed for TP-29707BD4: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,327 [ERROR] ❌ Save failed for TP-18552F60: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:49,327 [INFO]   [Page 8/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:55:52,332 [INFO]   [Page 9/10] Fetching...
+2026-04-21 15:55:54,809 [INFO]   [Page 9/10] 20 parsed
+2026-04-21 15:55:54,811 [ERROR] ❌ Save failed for TP-BB3C96BB: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,812 [ERROR] ❌ Save failed for TP-82D6F8A0: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,812 [ERROR] ❌ Save failed for TP-5C989609: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,813 [ERROR] ❌ Save failed for TP-E9D22806: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,813 [ERROR] ❌ Save failed for TP-363888D5: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,813 [ERROR] ❌ Save failed for TP-31B81B56: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,813 [ERROR] ❌ Save failed for TP-3A23ECF7: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,814 [ERROR] ❌ Save failed for TP-7B303223: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,814 [ERROR] ❌ Save failed for TP-6A1348B7: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,814 [ERROR] ❌ Save failed for TP-68DD80EA: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,814 [ERROR] ❌ Save failed for TP-D12F3E24: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,815 [ERROR] ❌ Save failed for TP-4C5F6B4F: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,815 [ERROR] ❌ Save failed for TP-BB6F3C6A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,815 [ERROR] ❌ Save failed for TP-4AF49E6A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,815 [ERROR] ❌ Save failed for TP-3D9D55DA: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,816 [ERROR] ❌ Save failed for TP-01C5FAFA: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,816 [ERROR] ❌ Save failed for TP-7C5AA609: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,816 [ERROR] ❌ Save failed for TP-0453BDCC: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,816 [ERROR] ❌ Save failed for TP-28349BB0: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,816 [ERROR] ❌ Save failed for TP-5E0529A3: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:55:54,816 [INFO]   [Page 9/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:55:57,821 [INFO]   [Page 10/10] Fetching...
+2026-04-21 15:56:00,248 [INFO]   [Page 10/10] 20 parsed
+2026-04-21 15:56:00,249 [ERROR] ❌ Save failed for TP-F501EF6A: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,249 [ERROR] ❌ Save failed for TP-164E69CC: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,250 [ERROR] ❌ Save failed for TP-606A3B13: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,250 [ERROR] ❌ Save failed for TP-FA24F2EE: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,250 [ERROR] ❌ Save failed for TP-B43175CD: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,250 [ERROR] ❌ Save failed for TP-AF4FBD3D: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,251 [ERROR] ❌ Save failed for TP-E9197FEC: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,251 [ERROR] ❌ Save failed for TP-237DE525: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,251 [ERROR] ❌ Save failed for TP-36E52302: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,251 [ERROR] ❌ Save failed for TP-1635E0EA: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,251 [ERROR] ❌ Save failed for TP-EC9332EB: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,252 [ERROR] ❌ Save failed for TP-BB68C784: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,252 [ERROR] ❌ Save failed for TP-5D6E88A1: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,252 [ERROR] ❌ Save failed for TP-35B49B68: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,252 [ERROR] ❌ Save failed for TP-E08043E2: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,253 [ERROR] ❌ Save failed for TP-BC37C81C: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,253 [ERROR] ❌ Save failed for TP-3EE357AD: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,253 [ERROR] ❌ Save failed for TP-893DD788: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,254 [ERROR] ❌ Save failed for TP-34831C7F: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,254 [ERROR] ❌ Save failed for TP-8F8F44E9: column "created_at" of relation "trustpilot_reviews" does not exist
+LINE 7:                 created_at, updated_at
+                        ^
+
+2026-04-21 15:56:00,254 [INFO]   [Page 10/10] ✅ 0 saved  ⏭️  20 duplicates  (total: 0)
+2026-04-21 15:56:03,331 [INFO] 
+============================================================
+2026-04-21 15:56:03,332 [INFO]   🕸️  SCRAPER COMPLETE
+2026-04-21 15:56:03,332 [INFO] ============================================================
+2026-04-21 15:56:03,332 [INFO]   ✅ New saved   : 0
+2026-04-21 15:56:03,332 [INFO]   ⏭️  Duplicates  : 200
+2026-04-21 15:56:03,332 [INFO]   ⏱️  Total time  : 54010ms
+2026-04-21 15:56:03,332 [INFO]   📦 Total in DB : 0
+2026-04-21 15:56:03,332 [INFO] 
+  ➡️  Next step → Intent Agent will classify new reviews automatically
+2026-04-21 15:56:03,332 [INFO]   📄 Log saved  → scraper_agent.log
+2026-04-21 15:56:03,333 [INFO] ============================================================
+
+2026-04-29 14:49:56,308 [INFO] 🔌 Initializing scraper DB connection pool...
+2026-04-29 14:49:56,349 [INFO] ✅ Trustpilot reviews table ready
+2026-04-29 14:49:56,349 [INFO] 🕸️  Trustpilot Scraper Agent Starting (Playwright)...
+2026-04-29 14:49:56,349 [INFO]    Mode      : Config ([('Ca-en', 'ca-en')])
+2026-04-29 14:49:56,349 [INFO]    Database  : ccms
+2026-04-29 14:49:56,349 [INFO]    Companies : 1
+2026-04-29 14:49:56,349 [INFO]    Max pages : 10
+2026-04-29 14:49:56,349 [INFO] ────────────────────────────────────────────────────────────
+2026-04-29 14:49:56,349 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-29 14:49:56,349 [INFO]   🏢 Company : Ca-en
+2026-04-29 14:49:56,349 [INFO]   🌐 URL     : https://www.trustpilot.com/review/ca-en
+2026-04-29 14:49:56,349 [INFO] ────────────────────────────────────────────────────────────
+2026-04-29 14:49:57,208 [INFO]   [Page 1] Fetching with Playwright browser...
+2026-04-29 14:50:00,061 [INFO]   [Page 1] 0 reviews parsed
+2026-04-29 14:50:00,061 [INFO]   [Page 1] ✅ 0 saved  ⏭️  0 duplicates
+2026-04-29 14:50:00,094 [INFO] 
+============================================================
+2026-04-29 14:50:00,094 [INFO]   🕸️  SCRAPER COMPLETE
+2026-04-29 14:50:00,094 [INFO] ============================================================
+2026-04-29 14:50:00,094 [INFO]   ✅ New saved   : 0
+2026-04-29 14:50:00,094 [INFO]   ⏭️  Duplicates  : 0
+2026-04-29 14:50:00,094 [INFO]   ⏱️  Total time  : 3744ms
+2026-04-29 14:50:00,094 [INFO]   📦 Total in DB : 0
+2026-04-29 14:50:00,095 [INFO] 
+  ➡️  Next step → Intent Agent will classify new reviews automatically
+2026-04-29 14:50:00,095 [INFO]   📄 Log saved  → scraper_agent.log
+2026-04-29 14:50:00,095 [INFO] ============================================================
+
+2026-04-29 16:00:35,814 [INFO] 🔌 Initializing scraper DB connection pool...
+2026-04-29 16:00:35,947 [INFO] ✅ Trustpilot reviews table ready
+2026-04-29 16:00:35,947 [INFO] 🕸️  Trustpilot Scraper Agent Starting (Playwright)...
+2026-04-29 16:00:35,947 [INFO]    Mode      : Config ([('Ca-en', 'ca-en')])
+2026-04-29 16:00:35,947 [INFO]    Database  : ccms
+2026-04-29 16:00:35,947 [INFO]    Companies : 1
+2026-04-29 16:00:35,947 [INFO]    Max pages : 10
+2026-04-29 16:00:35,947 [INFO] ────────────────────────────────────────────────────────────
+2026-04-29 16:00:35,947 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-29 16:00:35,947 [INFO]   🏢 Company : Ca-en
+2026-04-29 16:00:35,947 [INFO]   🌐 URL     : https://www.trustpilot.com/review/ca-en
+2026-04-29 16:00:35,947 [INFO] ────────────────────────────────────────────────────────────
+2026-04-29 16:00:36,795 [INFO]   [Page 1] Fetching with Playwright browser...
+2026-04-29 16:00:39,794 [INFO]   [Page 1] 0 reviews parsed
+2026-04-29 16:00:39,794 [INFO]   [Page 1] ✅ 0 saved  ⏭️  0 duplicates
+2026-04-29 16:00:39,818 [INFO] 
+============================================================
+2026-04-29 16:00:39,818 [INFO]   🕸️  SCRAPER COMPLETE
+2026-04-29 16:00:39,818 [INFO] ============================================================
+2026-04-29 16:00:39,818 [INFO]   ✅ New saved   : 0
+2026-04-29 16:00:39,818 [INFO]   ⏭️  Duplicates  : 0
+2026-04-29 16:00:39,818 [INFO]   ⏱️  Total time  : 3870ms
+2026-04-29 16:00:39,818 [INFO]   📦 Total in DB : 0
+2026-04-29 16:00:39,819 [INFO] 
+  ➡️  Next step → Intent Agent will classify new reviews automatically
+2026-04-29 16:00:39,819 [INFO]   📄 Log saved  → scraper_agent.log
+2026-04-29 16:00:39,819 [INFO] ============================================================
+
+2026-04-29 16:06:20,474 [INFO] 🔌 Initializing scraper DB connection pool...
+2026-04-29 16:06:20,510 [INFO] ✅ Trustpilot reviews table ready
+2026-04-29 16:06:20,510 [INFO] 🕸️  Trustpilot Scraper Agent Starting (Playwright)...

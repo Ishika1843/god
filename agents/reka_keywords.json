@@ -1,0 +1,310 @@
+{
+  "documents": [
+    {
+      "complaint_id": "EM002",
+      "keywords": [
+        "defective product purchase",
+        "request for refund",
+        "quality concern",
+        "unmet expectations",
+        "customer dissatisfaction",
+        "product not as described",
+        "swift complaint handling",
+        "long-time customer",
+        "substandard product",
+        "hard-earned money"
+      ]
+    },
+    {
+      "complaint_id": "EM003",
+      "keywords": [
+        "unauthorized charge",
+        "$2 fee per transaction",
+        "uninformed about fee",
+        "request for investigation",
+        "request for explanation",
+        "request for refund",
+        "prevention of future unauthorized charges",
+        "urgent matter",
+        "prompt resolution",
+        "written response"
+      ]
+    },
+    {
+      "complaint_id": "EM004",
+      "keywords": [
+        "lost credit card",
+        "immediate block request",
+        "unauthorized transactions",
+        "account monitoring",
+        "replacement card issuance",
+        "delivery timeline confirmation"
+      ]
+    },
+    {
+      "complaint_id": "EM005",
+      "keywords": [
+        "online banking portal access issue",
+        "correct credentials not accepted",
+        "browser troubleshooting unsuccessful",
+        "account management dependency",
+        "request for investigation and assistance"
+      ]
+    },
+    {
+      "complaint_id": "EM006",
+      "keywords": [
+        "online banking portal access issue",
+        "correct credentials not accepted",
+        "browser troubleshooting unsuccessful",
+        "account management disruption",
+        "request for investigation and assistance"
+      ]
+    },
+    {
+      "complaint_id": "EM007",
+      "keywords": [
+        "online banking portal access issue",
+        "correct credentials not accepted",
+        "browser troubleshooting unsuccessful",
+        "account management disruption",
+        "request for investigation and assistance"
+      ]
+    },
+    {
+      "complaint_id": "EM009",
+      "keywords": []
+    },
+    {
+      "complaint_id": "EM010",
+      "keywords": [
+        "lost credit card",
+        "immediate block request",
+        "unauthorized transactions",
+        "account monitoring",
+        "replacement card issuance",
+        "delivery timeline confirmation"
+      ]
+    },
+    {
+      "complaint_id": "EM011",
+      "keywords": [
+        "defective product purchase",
+        "request for refund",
+        "quality concern",
+        "unmet expectations",
+        "customer dissatisfaction",
+        "product not as described",
+        "swift complaint handling",
+        "long-time customer",
+        "substandard product",
+        "hard-earned money"
+      ]
+    },
+    {
+      "complaint_id": "EM012",
+      "keywords": [
+        "online banking portal access issue",
+        "correct credentials not accepted",
+        "troubleshooting steps unsuccessful",
+        "account management disruption",
+        "request for investigation and assistance"
+      ]
+    },
+    {
+      "complaint_id": "EM013",
+      "keywords": [
+        "online banking portal access issue",
+        "correct credentials not accepted",
+        "browser troubleshooting unsuccessful",
+        "account management disruption",
+        "request for investigation and assistance"
+      ]
+    },
+    {
+      "complaint_id": "EM014",
+      "keywords": [
+        "google account access request",
+        "verification code sent",
+        "potential unauthorized access",
+        "do not forward code",
+        "no reply email",
+        "google accounts team notification"
+      ]
+    },
+    {
+      "complaint_id": "EM015",
+      "keywords": [
+        "net banking password reset failure",
+        "account locked",
+        "old mobile number for otp",
+        "mobile number update not reflected",
+        "credit card bill payment delay",
+        "late payment fee",
+        "interest charge",
+        "urgent assistance requested",
+        "additional verification willingness"
+      ]
+    },
+    {
+      "complaint_id": "TP-4539D2AF",
+      "keywords": []
+    },
+    {
+      "complaint_id": "TP-19405CC7",
+      "keywords": [
+        "gentle assistance",
+        "advice on savings",
+        "account safety assurance"
+      ]
+    },
+    {
+      "complaint_id": "TP-85BDEA73",
+      "keywords": [
+        "banking issues",
+        "partially sighted customer",
+        "communication difficulties",
+        "account closure challenges",
+        "deceased spouse consent requirement",
+        "death certificate presentation",
+        "unhelpful staff",
+        "positive staff experience",
+        "common sense problem-solving",
+        "emotional relief"
+      ]
+    },
+    {
+      "complaint_id": "TP-9C05DEA8",
+      "keywords": [
+        "mortgage application",
+        "excellent customer service",
+        "professional",
+        "friendly",
+        "approachable",
+        "tight timescale",
+        "highly recommended"
+      ]
+    },
+    {
+      "complaint_id": "TP-42114A35",
+      "keywords": [
+        "fraudulent transaction report",
+        "long wait time",
+        "card cancellation",
+        "replaced card issue",
+        "inadequate chat staff training",
+        "declined new card cancellation",
+        "decline in customer service",
+        "cost-cutting concerns"
+      ]
+    },
+    {
+      "complaint_id": "TP-D318289D",
+      "keywords": [
+        "loan enquiry",
+        "patient assistance",
+        "clear explanations",
+        "end-to-end support",
+        "product guidance",
+        "professionalism",
+        "stress-free experience"
+      ]
+    },
+    {
+      "complaint_id": "TP-7BE79B61",
+      "keywords": [
+        "mortgage application",
+        "fantastic help",
+        "advisor time investment",
+        "suitable mortgage plan",
+        "pleased with service"
+      ]
+    }
+  ],
+  "summary": {
+    "top_keywords": [
+      "online banking portal access issue",
+      "correct credentials not accepted",
+      "request for investigation and assistance",
+      "browser troubleshooting unsuccessful",
+      "account management disruption",
+      "request for refund",
+      "defective product purchase",
+      "quality concern",
+      "unmet expectations",
+      "customer dissatisfaction",
+      "product not as described",
+      "swift complaint handling",
+      "long-time customer",
+      "substandard product",
+      "hard-earned money",
+      "lost credit card",
+      "immediate block request",
+      "unauthorized transactions",
+      "account monitoring",
+      "replacement card issuance",
+      "delivery timeline confirmation",
+      "mortgage application",
+      "unauthorized charge",
+      "$2 fee per transaction",
+      "uninformed about fee",
+      "request for investigation",
+      "request for explanation",
+      "prevention of future unauthorized charges",
+      "urgent matter",
+      "prompt resolution"
+    ],
+    "frequency": {
+      "online banking portal access issue": 5,
+      "correct credentials not accepted": 5,
+      "request for investigation and assistance": 5,
+      "browser troubleshooting unsuccessful": 4,
+      "account management disruption": 4,
+      "request for refund": 3,
+      "defective product purchase": 2,
+      "quality concern": 2,
+      "unmet expectations": 2,
+      "customer dissatisfaction": 2,
+      "product not as described": 2,
+      "swift complaint handling": 2,
+      "long-time customer": 2,
+      "substandard product": 2,
+      "hard-earned money": 2,
+      "lost credit card": 2,
+      "immediate block request": 2,
+      "unauthorized transactions": 2,
+      "account monitoring": 2,
+      "replacement card issuance": 2,
+      "delivery timeline confirmation": 2,
+      "mortgage application": 2,
+      "unauthorized charge": 1,
+      "$2 fee per transaction": 1,
+      "uninformed about fee": 1,
+      "request for investigation": 1,
+      "request for explanation": 1,
+      "prevention of future unauthorized charges": 1,
+      "urgent matter": 1,
+      "prompt resolution": 1,
+      "written response": 1,
+      "account management dependency": 1,
+      "troubleshooting steps unsuccessful": 1,
+      "google account access request": 1,
+      "verification code sent": 1,
+      "potential unauthorized access": 1,
+      "do not forward code": 1,
+      "no reply email": 1,
+      "google accounts team notification": 1,
+      "net banking password reset failure": 1,
+      "account locked": 1,
+      "old mobile number for otp": 1,
+      "mobile number update not reflected": 1,
+      "credit card bill payment delay": 1,
+      "late payment fee": 1,
+      "interest charge": 1,
+      "urgent assistance requested": 1,
+      "additional verification willingness": 1,
+      "gentle assistance": 1,
+      "advice on savings": 1
+    }
+  }
+}

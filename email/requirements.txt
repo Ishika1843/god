@@ -1,0 +1,4 @@
+imapclient
+email-reply-parser
+python-dotenv
+psycopg2-binary

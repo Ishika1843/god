@@ -1,0 +1,69 @@
+2026-03-04 02:20:30,625 [INFO] 🤖 Intent Detection Agent Starting...
+2026-03-04 02:20:30,676 [INFO] ✅ Intent table ready
+2026-03-04 02:20:30,677 [INFO] ✅ No unprocessed complaints — all caught up!
+2026-03-04 02:21:55,315 [INFO] 🤖 Intent Detection Agent Starting...
+2026-03-04 02:21:55,353 [INFO] ✅ Intent table ready
+2026-03-04 02:21:55,354 [INFO] 📋 Found 2 unprocessed complaint(s) (batch size: 20)
+2026-03-04 02:21:55,354 [INFO] ────────────────────────────────────────────────────────────
+2026-03-04 02:21:55,354 [INFO] 🔍 Processing : EM001
+2026-03-04 02:21:55,355 [INFO]    Subject    : mai badhiay
+2026-03-04 02:21:55,355 [INFO]    Channel    : email
+2026-03-04 02:21:55,355 [INFO]    Repeat     : 0
+2026-03-04 02:21:55,355 [INFO]    Attachment : Gemini_Generated_Image_vmp1byvmp1byvmp1.png
+2026-03-04 02:21:55,801 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 02:21:55,820 [WARNING]    ⚠️  Flagged for human review (low confidence or unknown type)
+2026-03-04 02:21:55,821 [INFO]    ✅ Type      : unknown
+2026-03-04 02:21:55,821 [INFO]    ✅ Priority  : low
+2026-03-04 02:21:55,821 [INFO]    ✅ Sentiment : neutral
+2026-03-04 02:21:55,821 [INFO]    ✅ Confidence: 0.2
+2026-03-04 02:21:55,821 [INFO]    ✅ Summary   : The complaint is unclear and lacks specific details
+2026-03-04 02:21:55,821 [INFO]    ⏱️  Time      : 463ms
+2026-03-04 02:21:55,821 [INFO] ────────────────────────────────────────────────────────────
+2026-03-04 02:21:55,821 [INFO] 🔍 Processing : EM002
+2026-03-04 02:21:55,821 [INFO]    Subject    : Complaint Regarding Defective Product Purchase
+2026-03-04 02:21:55,821 [INFO]    Channel    : email
+2026-03-04 02:21:55,821 [INFO]    Repeat     : 1
+2026-03-04 02:21:55,821 [INFO]    Attachment : IMG_2849.heic
+2026-03-04 02:21:56,598 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-04 02:21:56,603 [INFO]    ✅ Type      : product_complaint
+2026-03-04 02:21:56,603 [INFO]    ✅ Priority  : medium
+2026-03-04 02:21:56,603 [INFO]    ✅ Sentiment : frustrated
+2026-03-04 02:21:56,603 [INFO]    ✅ Confidence: 0.9
+2026-03-04 02:21:56,603 [INFO]    ✅ Summary   : The customer is unhappy with a defective product purchase and wants a refund.
+2026-03-04 02:21:56,603 [INFO]    ⏱️  Time      : 779ms
+2026-03-04 02:21:56,603 [INFO] ────────────────────────────────────────────────────────────
+2026-03-04 02:21:56,603 [INFO] 
+📊 Intent Detection Summary
+2026-03-04 02:21:56,603 [INFO]    Total      : 2
+2026-03-04 02:21:56,603 [INFO]    Processed  : 2
+2026-03-04 02:21:56,603 [INFO]    Failed     : 0
+2026-03-04 02:21:56,603 [INFO]    Need Review: 1
+2026-03-04 02:21:56,603 [INFO]    Total Time : 1288ms
+2026-03-04 02:21:56,603 [WARNING]    ⚠️  Review IDs     : EM001
+2026-04-21 12:22:42,289 [INFO] 🔌 Initializing DB connection pool...
+2026-04-21 12:22:42,615 [INFO] ✅ Intent table ready
+2026-04-21 12:22:42,698 [INFO] 🤖 Intent Detection Agent Starting...
+2026-04-21 12:22:42,705 [INFO] ✅ No unprocessed complaints — all caught up!
+2026-04-21 15:21:46,714 [INFO] 🔌 Initializing DB connection pool...
+2026-04-21 15:21:46,767 [INFO] ✅ Intent table ready
+2026-04-21 15:21:46,802 [INFO] 🤖 Intent Detection Agent Starting...
+2026-04-21 15:21:46,807 [INFO] ✅ No unprocessed complaints — all caught up!
+2026-04-21 15:28:43,403 [INFO] 🔌 Initializing DB connection pool...
+2026-04-21 15:28:43,445 [INFO] ✅ Intent table ready
+2026-04-21 15:28:43,478 [INFO] 🤖 Intent Detection Agent Starting...
+2026-04-21 15:28:43,481 [INFO] ✅ No unprocessed complaints — all caught up!
+2026-04-21 15:30:09,779 [WARNING] Failed to multipart ingest runs: Connection error caused failure to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. Please confirm your internet connection. ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='api.smith.langchain.com', port=443): Max retries exceeded with url: /runs/multipart (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.smith.langchain.com', port=443) at 0x121f04b90>, 'Connection to api.smith.langchain.com timed out. (connect timeout=3)'))"))
+Content-Length: 1656
+API Key: lsv2_********************************************0etrace=019daf7a-55f7-7080-aae0-8411bf1d2554,id=019daf7a-55f7-7080-aae0-8411bf1d2554
+2026-04-21 15:39:59,243 [INFO] 🔌 Initializing DB connection pool...
+2026-04-21 15:39:59,283 [INFO] ✅ Intent table ready
+2026-04-21 15:39:59,313 [INFO] 🤖 Intent Detection Agent Starting...
+2026-04-21 15:39:59,316 [INFO] ✅ No unprocessed complaints — all caught up!
+2026-04-21 15:51:35,962 [INFO] 🔌 Initializing DB connection pool...
+2026-04-21 15:51:36,004 [INFO] ✅ Intent table ready
+2026-04-21 15:51:36,037 [INFO] 🤖 Intent Detection Agent Starting...
+2026-04-21 15:51:36,040 [INFO] ✅ No unprocessed complaints — all caught up!
+2026-04-29 14:50:01,787 [INFO] 🔌 Initializing DB connection pool...
+2026-04-29 14:50:01,856 [INFO] ✅ Intent table ready
+2026-04-29 14:50:01,886 [INFO] 🤖 Intent Detection Agent Starting...
+2026-04-29 14:50:01,889 [INFO] ✅ No unprocessed complaints — all caught up!

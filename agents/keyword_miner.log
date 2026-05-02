@@ -1,0 +1,83 @@
+2026-04-01 00:55:30,981 [INFO] 🔍 Keyword Miner Starting (unsupervised mode)...
+2026-04-01 00:55:30,981 [INFO]    Clusters       : 6
+2026-04-01 00:55:30,981 [INFO]    Min word length: 4
+2026-04-01 00:55:30,981 [INFO]    Top N keywords : 20
+2026-04-01 00:55:30,981 [INFO] ────────────────────────────────────────────────────────────
+2026-04-01 00:55:31,013 [INFO] ✅ Fetched 266 total complaints/reviews
+2026-04-01 00:55:32,105 [INFO] ✅ Vectorized 266 documents × 1307 features
+2026-04-01 00:55:32,484 [INFO] 📈 Running elbow method to find optimal cluster count...
+2026-04-01 00:55:32,536 [INFO]    k=2: inertia=248.35
+2026-04-01 00:55:32,544 [INFO]    k=3: inertia=244.06
+2026-04-01 00:55:32,551 [INFO]    k=4: inertia=240.45
+2026-04-01 00:55:32,562 [INFO]    k=5: inertia=235.89
+2026-04-01 00:55:32,570 [INFO]    k=6: inertia=232.33
+2026-04-01 00:55:32,579 [INFO]    k=7: inertia=229.96
+2026-04-01 00:55:32,587 [INFO]    k=8: inertia=228.55
+2026-04-01 00:55:32,597 [INFO]    k=9: inertia=226.12
+2026-04-01 00:55:32,607 [INFO]    k=10: inertia=222.87
+2026-04-01 00:55:32,607 [INFO] 
+  Suggestion: look for the 'elbow' in the above inertia values
+2026-04-01 00:55:32,607 [INFO]   Then rerun with N_CLUSTERS = <your chosen k>
+2026-04-01 00:55:32,607 [INFO] 🔄 Reducing dimensions...
+2026-04-01 00:55:32,625 [INFO] 🔄 Clustering into 6 groups...
+2026-04-01 00:55:32,642 [INFO] ✅ Clustering complete — inertia: 232.33
+2026-04-01 00:55:32,647 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-01 00:55:32,647 [INFO]   📂 CLUSTER 0 — 'mortgage_process_professional' (44 docs)
+2026-04-01 00:55:32,647 [INFO]   🔑 Keywords : mortgage, process, professional, application, helpful, excellent, recommend, clear, friendly, advisor, advice, everything
+2026-04-01 00:55:32,647 [INFO]   🔗 Bigrams  : mortgage application, mortgage advice, whole process, mortgage advisor, excellent mortgage, arafat professional
+2026-04-01 00:55:32,647 [INFO]   📧 Samples  : ['Steve Nicholls  excellent service', 'The help I received during my mortgage application', 'Thoroughly recommend Truro HSBC..']
+2026-04-01 00:55:32,648 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-01 00:55:32,649 [INFO]   📂 CLUSTER 1 — 'premier_onboarding_helpful' (21 docs)
+2026-04-01 00:55:32,649 [INFO]   🔑 Keywords : premier, onboarding, helpful, account, process, lynda, smooth, alan, excellent, through, clear, upgrading
+2026-04-01 00:55:32,649 [INFO]   🔗 Bigrams  : premier onboarding, premier account, onboarding premier, lynda minshall, awesome premier, melissa premier
+2026-04-01 00:55:32,649 [INFO]   📧 Samples  : ['Smooth process upgrading to a Premier…', 'Great service for setting up Premier…', 'Very helpful']
+2026-04-01 00:55:32,655 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-01 00:55:32,655 [INFO]   📂 CLUSTER 2 — 'branch_excellent_helpful' (70 docs)
+2026-04-01 00:55:32,655 [INFO]   🔑 Keywords : branch, excellent, helpful, everything, visited, today, patient, friendly, professional, outstanding, helped, process
+2026-04-01 00:55:32,655 [INFO]   🔗 Bigrams  : explained everything, everything clearly, smooth stress, stress free, whole process, helpful patient
+2026-04-01 00:55:32,655 [INFO]   📧 Samples  : ['I had a great experience with Rishi', 'I had a great experience with Hinel…', 'Hollie Scott and Nick (Branch Manager)…']
+2026-04-01 00:55:32,657 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-01 00:55:32,657 [INFO]   📂 CLUSTER 3 — 'helpful_account_friendly' (28 docs)
+2026-04-01 00:55:32,657 [INFO]   🔑 Keywords : helpful, account, friendly, iyke, branch, rabia, high, street, joint, open, nice, savings
+2026-04-01 00:55:32,657 [INFO]   🔗 Bigrams  : iyke helpful, friendly helpful, joint account, rabia helpful, high street, helpful iyke
+2026-04-01 00:55:32,657 [INFO]   📧 Samples  : ['Clearly and kindly helpful', 'Very helpful', 'Rakhee at High Street Branch Coventry…']
+2026-04-01 00:55:32,668 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-01 00:55:32,668 [INFO]   📂 CLUSTER 4 — 'banking_account_excellent' (96 docs)
+2026-04-01 00:55:32,668 [INFO]   🔑 Keywords : banking, account, excellent, years, branch, card, credit, through, amazing, able, easy, helpful
+2026-04-01 00:55:32,668 [INFO]   🔗 Bigrams  : credit card, excellent easy, exactly information, mobile banking, fraudulent transaction, patrick hongkong
+2026-04-01 00:55:32,668 [INFO]   📧 Samples  : ['Complaint Regarding Defective Product Purchase', 'Urgent: Unauthorized $2 Charge Applied to Every Transaction', 'critical complaint']
+2026-04-01 00:55:32,670 [INFO] 
+────────────────────────────────────────────────────────────
+2026-04-01 00:55:32,670 [INFO]   📂 CLUSTER 5 — 'access_banking_account' (7 docs)
+2026-04-01 00:55:32,670 [INFO]   🔑 Keywords : access, banking, account, browser, portal, unable, card, transactions, additional, already, assist, attempt
+2026-04-01 00:55:32,670 [INFO]   🔗 Bigrams  : access account, access banking, banking portal, unable access, account despite, account performing
+2026-04-01 00:55:32,670 [INFO]   📧 Samples  : ['=?UTF-8?Q?Urgent=3A_Lost_Credit_Card_=E2=80=93_Immediate_Block_Request?=', 'Unable to Access Online Banking Portal', 'Unable to Access Online Banking Portal']
+2026-04-01 00:55:32,670 [INFO] 
+============================================================
+2026-04-01 00:55:32,670 [INFO]   MINING COMPLETE
+2026-04-01 00:55:32,670 [INFO] ============================================================
+2026-04-01 00:55:32,670 [INFO]   Total documents : 266
+2026-04-01 00:55:32,670 [INFO]   Clusters found  : 6
+2026-04-01 00:55:32,670 [INFO] 
+  CLUSTER SUMMARY:
+2026-04-01 00:55:32,670 [INFO]     [0] mortgage_process_professional       ████████████████████████████████████████ (44)
+2026-04-01 00:55:32,670 [INFO]     [1] premier_onboarding_helpful          █████████████████████ (21)
+2026-04-01 00:55:32,670 [INFO]     [2] branch_excellent_helpful            ████████████████████████████████████████ (70)
+2026-04-01 00:55:32,670 [INFO]     [3] helpful_account_friendly            ████████████████████████████ (28)
+2026-04-01 00:55:32,670 [INFO]     [4] banking_account_excellent           ████████████████████████████████████████ (96)
+2026-04-01 00:55:32,670 [INFO]     [5] access_banking_account              ███████ (7)
+2026-04-01 00:55:32,670 [INFO] ============================================================
+
+2026-04-01 00:55:32,671 [INFO] 
+✅ Full results → mined_keywords.json
+2026-04-01 00:55:32,671 [INFO] ✅ Keyword rules → mined_keyword_rules.py
+2026-04-01 00:55:32,671 [INFO] 
+  Review mined_keyword_rules.py, rename auto_labels if needed,
+2026-04-01 00:55:32,671 [INFO]   then paste KEYWORD_RULES into agents/Intent.py
+
+2026-04-01 01:17:58,717 [INFO] ✅ Fetched 266 total complaints/reviews

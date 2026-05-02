@@ -1,0 +1,29 @@
+[
+  {
+    "cluster_id": 3,
+    "label": "slow_customer_support",
+    "count": 21,
+    "samples": [
+      "I was advised by financial advisor to open a hsbc share dealing account. First had to open current account. No problem. Funded account no problem. Share dealing account was impossible to open on line. Very difficult going round in circles. The awful AI assistant unable to help and not able to put through to a person.  Ended up giving up and going to BOS. Very easy. Hsbc-Awful customer service. Dislike these automated chat bots that all companies use now. Much much better to be able to speak to someone right from the start.  Won't use hsbc for anything again.",
+      "HSBC\u2019s fraud detection system is nothing short of pathetic. Instead of intelligently protecting customers, it constantly blocks legitimate transactions and turns basic banking into an exercise in frustration.\n\nRoutine payments are flagged for no apparent reason, leaving customers unable to use their own money while navigating slow and unnecessary verification processes. It feels less like a security system and more like a blunt instrument that disrupts normal banking activity.\n\nFor a bank of HSBC\u2019s size, the technology and customer experience are shockingly poor. Rather than improving security, the system simply drives customers away through incompetence and inconvenience."
+    ]
+  },
+  {
+    "cluster_id": 2,
+    "label": "app_update_issue",
+    "count": 14,
+    "samples": [
+      "when the app updates, it stops working. if you delete the app and re-upload, it doesn't work anymore. No matter what you try, it doesn't work. your only option is to call them to unblock the issues they created. The app should work more reliably or have the ability to reset it online without phone calls. And the support staff answering should be trained - it's not the customer's internet that isn't working!!!",
+      "Absolutely disgusting forcing customer's to wait a week before being allowed to use online banking just for changing phone number i want compensation or I'll be taking yous to court i want a reply n compensation by the end of today"
+    ]
+  },
+  {
+    "cluster_id": 1,
+    "label": "fraud_issue",
+    "count": 11,
+    "samples": [
+      "Trying to report a fraudulent transaction on a credit card took forever. Initially told to call back once transaction had completed, while my card was cancelled and replaced meantime. When I did, they tried to cancel my new card.. the chat staff seem to be barely trained at all in their own systems and procedures. A shame, as it used to have such excellent customer service, but is no doubt cost-cutting",
+      "Dasha Horlova from the Kingsbridge branch very kindly assisted me with my HSBC credit card. I was visiting from Australia and was having issues getting my card to work. Dasha spent a lot of time to help and even called Australia to get someone to sort the problem"
+    ]
+  }
+]
