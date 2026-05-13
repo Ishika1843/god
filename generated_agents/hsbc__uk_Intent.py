@@ -1,3 +1,7 @@
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'agents'))
+
 import os
 import re
 import time
@@ -51,17 +55,18 @@ CONFIDENCE_THRESHOLD = 0.5
 VAGUE_BODY_THRESHOLD = 20    # words — below this, body is considered vague
 
 # ── Domain Config Loader ──────────────────────────────────────────────────────
-TRUSTPILOT_SQL_SNIPPET = """-- Trustpilot source: https://www.trustpilot.com/review/amazon.com SELECT r.complaint_id, r.subject, r.review_text, r.timestamp, r.repeat_count, r.channel, NULL as file_name, r.rating, r.platform FROM trustpilot_reviews r LEFT JOIN intent i ON r.complaint_id = i.complaint_id WHERE i.complaint_id IS NULL ORDER BY r.timestamp ASC LIMIT 20"""
+DOMAIN_CONFIG_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "generated_configs", "domain_config.json")
+
+TRUSTPILOT_SQL_SNIPPET = """-- Trustpilot source: https://www.trustpilot.com/review/www.hsbc.co.uk SELECT r.complaint_id, r.subject, r.review_text, r.timestamp, r.repeat_count, r.channel, NULL as file_name, r.rating, r.platform FROM trustpilot_reviews r LEFT JOIN intent i ON r.complaint_id = i.complaint_id WHERE r.source_url = 'https://www.trustpilot.com/review/www.hsbc.co.uk' AND i.complaint_id IS NULL ORDER BY r.timestamp ASC LIMIT 20"""
 
 VALID_COMPLAINT_TYPES = {
-        "product_quality",
+        "product_complaint",
+        "service_failure",
         "account_issue",
-        "payment_failure",
-        "unknown",
-        "seller_dispute",
-        "return_refund",
-        "delivery_issue",
-        "general_inquiry"
+        "fraud",
+        "general_inquiry",
+        "billing_error",
+        "unknown"
     }
 
 VALID_PRIORITIES = {"low", "medium", "high", "critical"}
@@ -140,17 +145,17 @@ llm_with_fallback = _primary_llm.with_fallbacks([_fallback_llm])
 
 # ── Prompts ───────────────────────────────────────────────────────────────────
 _cls_tmpl = """
-You are an expert complaint classification agent for Amazon, a E-Commerce / Retail company. Classify the complaint into one of the following types: delivery_issue, return_refund, product_quality, payment_failure, account_issue, seller_dispute, general_inquiry, unknown. When classifying, do not trust the subject line for priority and only consider the body text. If the body text is vague and under 20 words, assign a priority of low and a confidence of less than 0.5. If the subject line indicates urgency but the body is empty, classify as unknown with a priority of low and a confidence of 0.1. Follow the priority map: delivery_issue and return_refund are high, product_quality, account_issue, and seller_dispute are medium, payment_failure is critical, and general_inquiry and unknown are low. If the repeat count is greater than 2, bump the priority one level, and if it's greater than 5 with a body text of 20 words or more, classify as critical. If legal keywords are present in the body text, classify as critical. Output the complaint type, confidence, priority, sentiment, summary, and reasoning. Consider the input variables: {complaint_id}, {channel}, {subject}, {text}, {repeat_count}, {has_attachment}, {timestamp}, and {rule_hint}. Return ONLY a valid JSON object. No markdown. No explanation. No extra text.
+You are an expert complaint classification agent for HSBC  UK, a Banking & Financial Services company. Classify the following complaint into one of these categories: [fraud, billing_error, service_failure, account_issue, product_complaint, general_inquiry, unknown]. When classifying, do not trust the subject line for priority and only consider the body text. If the body text is vague and under 20 words, assign a low priority and confidence below 0.5. If the subject line indicates urgency but the body is empty, classify as unknown with low priority and 0.1 confidence. Follow these classification rules in strict priority order using the priority map: fraud (critical), billing_error (high), service_failure (high), account_issue (medium), product_complaint (medium), general_inquiry (low), unknown (low). If the repeat count is greater than 2, bump the priority one level, and if it's greater than 5 with a body over 20 words, or if legal keywords are present in the body, escalate to critical. Consider domain-specific keywords such as 'overdraft', 'transaction', 'account freeze', 'loan issue', 'credit card problem', 'investment query'. Output the complaint_type, confidence, priority, sentiment, summary, and reasoning. Input variables are {complaint_id}, {channel}, {subject}, {text}, {repeat_count}, {has_attachment}, {timestamp}, and {rule_hint}. Return ONLY a valid JSON object. No markdown. No explanation. No extra text.
 """
 CLASSIFICATION_PROMPT = ChatPromptTemplate.from_template(_cls_tmpl)
 
 _ver_tmpl = """
-You are a senior complaint auditor at Amazon. Re-classify the complaint independently of the primary agent's prediction, {predicted_type}. Consider the subject line {subject} and the body text {text}, as well as the repeat count {repeat_count}. Make domain-specific distinctions, such as differentiating between delivery issues and return refunds. Apply anti-manipulation rules, such as not trusting the subject line for priority. Output the complaint type, confidence, whether you agree with the primary agent's prediction, priority, sentiment, and reasoning. Return ONLY a valid JSON object. No markdown. No extra text.
+You are a senior complaint auditor at HSBC  UK. Re-classify the complaint based on the predicted type {predicted_type} from the primary agent. Independently assess the complaint considering domain-specific distinctions such as the difference between a billing error and a service failure. Apply anti-manipulation rules, such as not trusting the subject line for priority. Output the complaint_type, confidence, agree (bool indicating agreement with the primary agent), priority, sentiment, and reasoning. Input variables are {predicted_type}, {subject}, {text}, and {repeat_count}. Consider the context of Banking & Financial Services and the specific products and services offered by HSBC  UK, such as current accounts, credit cards, loans, and investments. Return ONLY a valid JSON object. No markdown. No extra text.
 """
 VERIFICATION_PROMPT = ChatPromptTemplate.from_template(_ver_tmpl)
 
 _tie_tmpl = """
-You are the chief complaint analyst at Amazon. You have two conflicting classifications: {type_1} with a confidence of {conf_1} and {type_2} with a confidence of {conf_2}. Consider the subject line {subject} and the body text {text}. Apply anti-manipulation rules and make a final binding decision. Output the complaint type, confidence, priority, sentiment, and reasoning. Return ONLY valid JSON. No markdown. No extra text.
+You are the chief complaint analyst at HSBC  UK. Given two conflicting complaint types {type_1} and {type_2} with confidence scores {conf_1} and {conf_2}, make a final binding decision. Consider the subject {subject} and text {text} of the complaint, and apply anti-manipulation rules. Output the complaint_type, confidence, priority, sentiment, and reasoning. Input variables are {type_1}, {conf_1}, {type_2}, {conf_2}, {subject}, and {text}. Use your expertise in Banking & Financial Services to resolve the conflict, taking into account the specific context of HSBC  UK's products and services. Return ONLY valid JSON. No markdown. No extra text.
 """
 TIEBREAKER_PROMPT = ChatPromptTemplate.from_template(_tie_tmpl)
 

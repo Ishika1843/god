@@ -1,3 +1,7 @@
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'agents'))
+
 import os
 import re
 import time
@@ -51,16 +55,18 @@ CONFIDENCE_THRESHOLD = 0.5
 VAGUE_BODY_THRESHOLD = 20    # words — below this, body is considered vague
 
 # ── Domain Config Loader ──────────────────────────────────────────────────────
-TRUSTPILOT_SQL_SNIPPET = """SELECT -- Trustpilot source: https://www.trustpilot.com/review/combinedinsurance.com/ca-en r.complaint_id, r.subject, r.review_text, r.timestamp, r.repeat_count, r.channel, NULL as file_name, r.rating, r.platform FROM trustpilot_reviews r LEFT JOIN intent i ON r.complaint_id = i.complaint_id WHERE i.complaint_id IS NULL ORDER BY r.timestamp ASC LIMIT 20"""
+DOMAIN_CONFIG_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "generated_configs", "domain_config.json")
+
+TRUSTPILOT_SQL_SNIPPET = """SELECT -- Trustpilot source: https://www.trustpilot.com/review/hsbc.co.uk r.complaint_id, r.subject, r.review_text, r.timestamp, r.repeat_count, r.channel, NULL as file_name, r.rating, r.platform FROM trustpilot_reviews r LEFT JOIN intent i ON r.complaint_id = i.complaint_id WHERE r.source_url = 'https://www.trustpilot.com/review/hsbc.co.uk' AND i.complaint_id IS NULL ORDER BY r.timestamp ASC LIMIT 20"""
 
 VALID_COMPLAINT_TYPES = {
-        "service_failure",
-        "general_inquiry",
         "account_issue",
+        "general_inquiry",
+        "service_failure",
         "billing_error",
-        "unknown",
         "fraud",
-        "product_complaint"
+        "product_complaint",
+        "unknown"
     }
 
 VALID_PRIORITIES = {"low", "medium", "high", "critical"}
@@ -139,17 +145,17 @@ llm_with_fallback = _primary_llm.with_fallbacks([_fallback_llm])
 
 # ── Prompts ───────────────────────────────────────────────────────────────────
 _cls_tmpl = """
-You are an expert complaint classification agent for Combined Insurance (Canada), a Banking & Financial Services company. Classify complaints into one of the following types: [fraud, billing_error, service_failure, account_issue, product_complaint, general_inquiry]. When classifying, do not trust the subject line for priority and only consider the body text. If the body text is vague and under 20 words, assign a priority of low and a confidence of less than 0.5. If the subject line indicates urgency but the body is empty, assign a priority of low and a confidence of 0.1. Classify based on the following priority rules in strict order: fraud (critical), billing_error (high), service_failure (high), account_issue (medium), product_complaint (medium), general_inquiry (low). If a complaint is repeated more than twice, bump the priority one level, and if repeated more than five times with a body over 20 words, assign a critical priority. If legal keywords are present in the body, assign a critical priority. Output the following fields: complaint_type, confidence, priority, sentiment, summary, reasoning. Consider the input variables: {complaint_id}, {channel}, {subject}, {text}, {repeat_count}, {has_attachment}, {timestamp}, {rule_hint}. Return ONLY a valid JSON object. No markdown. No explanation. No extra text.
+You are an expert complaint classification agent for HSBC UK, a Banking & Financial Services company. Classify the following complaint into one of the categories: [fraud, billing_error, service_failure, account_issue, product_complaint, general_inquiry, unknown]. When classifying, do not trust the subject line for priority, and only consider the body text. If the body text is vague and under 20 words, assign a priority of low and a confidence of less than 0.5. If the subject indicates urgency but the body is empty, classify as unknown with a priority of low and a confidence of 0.1. Use the following priority map in strict order: fraud (critical), billing_error (high), service_failure (high), account_issue (medium), product_complaint (medium), general_inquiry (low), unknown (low). If the repeat count is greater than 2, bump the priority one level, and if it's greater than 5 with a body text of 20 words or more, assign a critical priority. If legal keywords are present in the body, assign a critical priority. Classify the complaint based on the input variables {complaint_id}, {channel}, {subject}, {text}, {repeat_count}, {has_attachment}, {timestamp}, and {rule_hint}. Output the complaint_type, confidence, priority, sentiment, summary, and reasoning. Return ONLY a valid JSON object. No markdown. No explanation. No extra text.
 """
 CLASSIFICATION_PROMPT = ChatPromptTemplate.from_template(_cls_tmpl)
 
 _ver_tmpl = """
-You are a senior complaint auditor at Combined Insurance (Canada). Re-classify the complaint independently of the primary agent's prediction ({predicted_type}). Consider domain-specific key distinctions, such as the difference between a billing error and a service failure. Apply anti-manipulation rules, such as not trusting the subject line for priority. Output the following fields: complaint_type, confidence, agree (bool), priority, sentiment, reasoning. Consider the input variables: {predicted_type}, {subject}, {text}, {repeat_count}. Return ONLY a valid JSON object. No markdown. No extra text.
+You are a senior complaint auditor at HSBC UK. Re-classify the complaint based on the predicted type {predicted_type} from the primary agent. Independently evaluate the complaint using domain-specific key distinctions and anti-manipulation rules. Consider the input variables {predicted_type}, {subject}, {text}, and {repeat_count}. Output the complaint_type, confidence, agree (bool), priority, sentiment, and reasoning. Return ONLY a valid JSON object. No markdown. No extra text.
 """
 VERIFICATION_PROMPT = ChatPromptTemplate.from_template(_ver_tmpl)
 
 _tie_tmpl = """
-You are the chief complaint analyst at Combined Insurance (Canada). You have been presented with two conflicting complaint types ({type_1} and {type_2}) and their corresponding confidence scores ({conf_1} and {conf_2}). Make a final binding decision considering the subject ({subject}) and text ({text}). Apply anti-manipulation rules, such as considering the body text over the subject line. Output the following fields: complaint_type, confidence, priority, sentiment, reasoning. Return ONLY valid JSON. No markdown. No extra text.
+You are the chief complaint analyst at HSBC UK. Given two conflicting complaint types {type_1} and {type_2} with confidence scores {conf_1} and {conf_2}, make a final binding decision. Consider the input variables {type_1}, {conf_1}, {type_2}, {conf_2}, {subject}, and {text}. Apply anti-manipulation rules and domain-specific knowledge to resolve the conflict. Output the complaint_type, confidence, priority, sentiment, and reasoning. Return ONLY valid JSON. No markdown. No extra text.
 """
 TIEBREAKER_PROMPT = ChatPromptTemplate.from_template(_tie_tmpl)
 

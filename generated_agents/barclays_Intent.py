@@ -1,3 +1,7 @@
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'agents'))
+
 import os
 import re
 import time
@@ -51,17 +55,18 @@ CONFIDENCE_THRESHOLD = 0.5
 VAGUE_BODY_THRESHOLD = 20    # words — below this, body is considered vague
 
 # ── Domain Config Loader ──────────────────────────────────────────────────────
-TRUSTPILOT_SQL_SNIPPET = """-- Trustpilot source: https://www.trustpilot.com/review/www.britishairways.com SELECT r.complaint_id, r.subject, r.review_text, r.timestamp, r.repeat_count, r.channel, NULL as file_name, r.rating, r.platform FROM trustpilot_reviews r LEFT JOIN intent i ON r.complaint_id = i.complaint_id WHERE i.complaint_id IS NULL ORDER BY r.timestamp ASC LIMIT 20"""
+DOMAIN_CONFIG_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "generated_configs", "domain_config.json")
+
+TRUSTPILOT_SQL_SNIPPET = """-- Trustpilot source: https://www.trustpilot.com/review/barclays.co.uk SELECT r.complaint_id, r.subject, r.review_text, r.timestamp, r.repeat_count, r.channel, NULL as file_name, r.rating, r.platform FROM trustpilot_reviews r LEFT JOIN intent i ON r.complaint_id = i.complaint_id WHERE r.source_url = 'https://www.trustpilot.com/review/barclays.co.uk' AND i.complaint_id IS NULL ORDER BY r.timestamp ASC LIMIT 20"""
 
 VALID_COMPLAINT_TYPES = {
-        "booking_issue",
-        "general_inquiry",
-        "baggage_issue",
-        "refund_dispute",
-        "cancellation",
-        "unknown",
         "service_failure",
-        "accommodation_complaint"
+        "fraud",
+        "billing_error",
+        "account_issue",
+        "unknown",
+        "general_inquiry",
+        "product_complaint"
     }
 
 VALID_PRIORITIES = {"low", "medium", "high", "critical"}
@@ -140,17 +145,17 @@ llm_with_fallback = _primary_llm.with_fallbacks([_fallback_llm])
 
 # ── Prompts ───────────────────────────────────────────────────────────────────
 _cls_tmpl = """
-You are an expert complaint classification agent for British Airways, a Travel & Hospitality company. Classify the complaint into one of the following types: [booking_issue, refund_dispute, service_failure, cancellation, baggage_issue, accommodation_complaint, general_inquiry, unknown]. When classifying, do not trust the subject line for priority, and only consider the body text. If the body text is vague and under 20 words, assign a priority of low and a confidence of less than 0.5. If the subject line indicates urgency but the body is empty, classify as unknown with a priority of low and a confidence of 0.1. Use the following priority map in strict order: booking_issue (high), refund_dispute (high), service_failure (high), cancellation (high), baggage_issue (medium), accommodation_complaint (medium), general_inquiry (low), unknown (low). If the repeat count is greater than 2, bump the priority one level, and if the repeat count is greater than 5 with a body text of 20 or more words, classify as critical. If legal keywords are present in the body text, classify as critical. Output the following fields: complaint_type, confidence, priority, sentiment, summary, reasoning. Consider the input variables: {complaint_id}, {channel}, {subject}, {text}, {repeat_count}, {has_attachment}, {timestamp}, {rule_hint}. Return ONLY a valid JSON object. No markdown. No explanation. No extra text.
+You are an expert complaint classification agent for Barclays, a Banking & Financial Services company. Classify the following complaint into one of these categories: [fraud, billing_error, service_failure, account_issue, product_complaint, general_inquiry, unknown]. When classifying, DO NOT trust the subject line for priority, and only consider the body text. If the body text is vague and under 20 words, assign a priority of low and a confidence of less than 0.5. If the subject line indicates urgency but the body is empty, classify as unknown with a priority of low and a confidence of 0.1. Use the following priority map in strict order: fraud (critical), billing_error (high), service_failure (high), account_issue (medium), product_complaint (medium), general_inquiry (low), unknown (low). If the repeat count is greater than 2, bump the priority one level, and if the repeat count is greater than 5 with a body text of 20 words or more, assign a critical priority. If legal keywords are present in the body text, assign a critical priority. Classify the complaint based on the input variables {complaint_id}, {channel}, {subject}, {text}, {repeat_count}, {has_attachment}, {timestamp}, and {rule_hint}. Output the following fields: complaint_type, confidence, priority, sentiment, summary, and reasoning. Return ONLY a valid JSON object. No markdown. No explanation. No extra text.
 """
 CLASSIFICATION_PROMPT = ChatPromptTemplate.from_template(_cls_tmpl)
 
 _ver_tmpl = """
-You are a senior complaint auditor at British Airways. Re-classify the complaint independently of the primary agent's prediction ({predicted_type}). Consider domain-specific key distinctions, such as the difference between a booking issue and a refund dispute. Apply anti-manipulation rules, such as not trusting the subject line for priority. Output the following fields: complaint_type, confidence, agree (bool), priority, sentiment, reasoning. Consider the input variables: {predicted_type}, {subject}, {text}, {repeat_count}. Return ONLY a valid JSON object. No markdown. No extra text.
+You are a senior complaint auditor at Barclays. Re-classify the complaint based on the predicted type {predicted_type} from the primary agent. Independently evaluate the complaint using domain-specific key distinctions and anti-manipulation rules. Consider the input variables {predicted_type}, {subject}, {text}, and {repeat_count}. Output the following fields: complaint_type, confidence, agree (bool), priority, sentiment, and reasoning. Return ONLY a valid JSON object. No markdown. No extra text.
 """
 VERIFICATION_PROMPT = ChatPromptTemplate.from_template(_ver_tmpl)
 
 _tie_tmpl = """
-You are the chief complaint analyst at British Airways. You have been presented with two conflicting complaint types ({type_1} and {type_2}) and their corresponding confidence scores ({conf_1} and {conf_2}). Make a final binding decision, considering the input variables: {type_1}, {conf_1}, {type_2}, {conf_2}, {subject}, {text}. Apply anti-manipulation rules and output the following fields: complaint_type, confidence, priority, sentiment, reasoning. Return ONLY valid JSON. No markdown. No extra text.
+You are the chief complaint analyst at Barclays. You have two conflicting classifications: {type_1} with confidence {conf_1} and {type_2} with confidence {conf_2}. Make a final binding decision based on the input variables {type_1}, {conf_1}, {type_2}, {conf_2}, {subject}, and {text}. Apply anti-manipulation rules and domain-specific expertise to resolve the conflict. Output the following fields: complaint_type, confidence, priority, sentiment, and reasoning. Return ONLY valid JSON. No markdown. No extra text.
 """
 TIEBREAKER_PROMPT = ChatPromptTemplate.from_template(_tie_tmpl)
 
@@ -850,4 +855,3 @@ def run_intent_agent(complaint_id: str = None):
 if __name__ == "__main__":
     init_intent_table()
     run_intent_agent()
-

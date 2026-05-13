@@ -1,7 +1,8 @@
 import os
 from dotenv import load_dotenv
 
-load_dotenv()
+env_path = os.path.join(os.path.dirname(__file__), '.env')
+load_dotenv(dotenv_path=env_path)
 
 IMAP_SERVER = os.getenv("IMAP_SERVER")
 IMAP_EMAIL = os.getenv("IMAP_EMAIL")

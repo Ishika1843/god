@@ -202,7 +202,7 @@ RULES:
 4. TRUSTPILOT SQL SNIPPET:
    - PostgreSQL SELECT query with comment: -- Trustpilot source: {trustpilot_url}
    - Selects from trustpilot_reviews r LEFT JOIN intent i ON r.complaint_id = i.complaint_id
-   - WHERE i.complaint_id IS NULL
+   - WHERE r.source_url = '{trustpilot_url}' AND i.complaint_id IS NULL
    - Columns: r.complaint_id, r.subject, r.review_text, r.timestamp, r.repeat_count, r.channel, NULL as file_name, r.rating, r.platform
    - ORDER BY r.timestamp ASC
    - LIMIT 20
@@ -211,12 +211,27 @@ Make prompts deeply specific to {industry_label} with domain vocabulary and conc
 Return ONLY the JSON object.
 """)
 
+# ── Utils ─────────────────────────────────────────────────────────────────────
+def resolve_trustpilot_url(company_name: str) -> str:
+    """Intelligently derives a Trustpilot URL from a company name."""
+    # Clean name: remove special chars, lowercase, remove spaces
+    clean_name = re.sub(r'[^a-zA-Z0-9]', '', company_name).lower()
+    
+    # Common domains/slugs heuristics
+    if "amazon" in clean_name: return "https://www.trustpilot.com/review/amazon.com"
+    if "hsbc" in clean_name:   return "https://www.trustpilot.com/review/www.hsbc.co.uk"
+    if "barclays" in clean_name: return "https://www.trustpilot.com/review/barclays.co.uk"
+    if "britishairways" in clean_name or "ba" == clean_name: return "https://www.trustpilot.com/review/www.britishairways.com"
+    
+    # Default fallback: try .com or .co.uk
+    return f"https://www.trustpilot.com/review/{clean_name}.com"
+
 # ── Collect User Input ────────────────────────────────────────────────────────
 def collect_user_input() -> dict:
     print("\n" + "━" * 60)
     print("  ⚡  DOMAIN-AWARE PROMPT GENERATOR")
     print("━" * 60)
-    print("  Generates & patches prompts directly into Intent.py\n")
+    print("  Intelligently automates setup from Company Name\n")
 
     while True:
         company_name = input("  🏢  Company Name: ").strip()
@@ -225,7 +240,8 @@ def collect_user_input() -> dict:
         print("  ⚠️   Company name cannot be empty.")
 
     print("\n  📂  Select your Industry:\n")
-    for key, val in INDUSTRY_CATEGORIES.items():
+    industry_list = list(INDUSTRY_CATEGORIES.items())
+    for key, val in industry_list:
         print(f"       {key:>2}.  {val['label']}")
 
     while True:
@@ -244,12 +260,12 @@ def collect_user_input() -> dict:
         if custom_desc:
             industry_label = custom_desc
 
-    print(f"\n  📋  Default categories for {industry_label}:")
-    for i, cat in enumerate(categories, 1):
-        print(f"       {i:>2}.  {cat.replace('_', ' ')}")
+    print(f"\n  📋  Default categories for {industry_label} loaded.")
+    # Show categories but don't force removal step if they want to keep all
+    print(f"      [{', '.join([c.replace('_', ' ') for c in categories])}]")
 
     remove_input = input(
-        "\n  Remove any? Enter numbers separated by commas (or Enter to keep all): "
+        "\n  Remove any? (Enter numbers separated by commas, or Enter to keep all): "
     ).strip()
 
     if remove_input:
@@ -257,18 +273,21 @@ def collect_user_input() -> dict:
             remove_idx = [int(x.strip()) - 1 for x in remove_input.split(",")]
             categories   = [c for i, c in enumerate(categories) if i not in remove_idx]
             priority_map = {k: v for k, v in priority_map.items() if k in categories}
-            print(f"  ✅  Categories: {', '.join(categories)}")
+            print(f"  ✅  Final Categories: {', '.join(categories)}")
         except ValueError:
             print("  ⚠️   Invalid input — keeping all categories.")
 
-    while True:
-        tp_slug = input("\n  🌐  Trustpilot slug (e.g. acmebank.com): ").strip()
-        if tp_slug:
-            break
-        print("  ⚠️   Trustpilot slug cannot be empty.")
-
-    trustpilot_url = f"https://www.trustpilot.com/review/{tp_slug}"
-    print(f"  ✅  Trustpilot URL: {trustpilot_url}")
+    # AUTO-RESOLUTION
+    trustpilot_url = resolve_trustpilot_url(company_name)
+    print(f"\n  🌐  Auto-resolved Trustpilot: {trustpilot_url}")
+    
+    confirm_url = input("      Is this correct? (Y/n or enter manual URL): ").strip()
+    if confirm_url.lower() not in ["", "y", "yes"]:
+        if "http" in confirm_url:
+            trustpilot_url = confirm_url
+        else:
+            tp_slug = confirm_url if confirm_url else input("      Enter Trustpilot slug: ").strip()
+            trustpilot_url = f"https://www.trustpilot.com/review/{tp_slug}"
 
     load_dotenv()
     groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
@@ -329,7 +348,7 @@ def save_domain_config(result: dict, config: dict) -> str:
         "trustpilot_sql_snippet": result.get("trustpilot_sql_snippet", "")
     }
 
-    config_path = os.path.join(os.path.dirname(__file__), "domain_config.json")
+    config_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "generated_configs", "domain_config.json")
     with open(config_path, "w", encoding="utf-8") as f:
         json.dump(domain_config, f, indent=4)
         
@@ -339,7 +358,7 @@ def save_domain_config(result: dict, config: dict) -> str:
 # ── Create Custom Intent File ─────────────────────────────────────────────────
 def create_custom_intent_file(result: dict, config: dict) -> str:
     company_slug = config["company_name"].lower().replace(" ", "_")
-    target_file = os.path.join(os.path.dirname(__file__), f"{company_slug}_Intent.py")
+    target_file = os.path.join(os.path.dirname(os.path.dirname(__file__)), "generated_agents", f"{company_slug}_Intent.py")
     source_file = os.path.join(os.path.dirname(__file__), "Intent.py")
 
     with open(source_file, "r", encoding="utf-8") as f:
@@ -351,9 +370,13 @@ def create_custom_intent_file(result: dict, config: dict) -> str:
     cat_set = set(categories)
     cat_set_str = "{\n        " + ",\n        ".join(f'"{c}"' for c in cat_set) + "\n    }"
 
-    content = re.sub(
+    # Inject sys path to allow importing from agents/ at the very top of the file
+    sys_path_injection = "import sys\nimport os\nsys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'agents'))\n\n"
+    
+    content = sys_path_injection + re.sub(
         r'DOMAIN_CONFIG_PATH\s*=\s*os\.path\.join.*?TRUSTPILOT_SQL_SNIPPET',
-        'TRUSTPILOT_SQL_SNIPPET',
+        f'DOMAIN_CONFIG_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "generated_configs", "domain_config.json")\n\n'
+        f'TRUSTPILOT_SQL_SNIPPET',
         content,
         flags=re.DOTALL
     )
@@ -478,7 +501,7 @@ def main():
 
         # Save JSON snapshot for reference
         company_slug = config["company_name"].lower().replace(" ", "_")
-        json_file    = f"{company_slug}_prompts_snapshot.json"
+        json_file    = os.path.join(os.path.dirname(os.path.dirname(__file__)), "generated_configs", f"{company_slug}_prompts_snapshot.json")
         with open(json_file, "w", encoding="utf-8") as f:
             json.dump(result, f, indent=2)
         log.info(f"📋 JSON snapshot → {json_file}")

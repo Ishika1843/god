@@ -540,17 +540,22 @@ except ImportError:
     raise ImportError("pip install beautifulsoup4")
 
 # ── Load dynamic company from domain_config.json ─────────────────────────────
-domain_config_path = os.path.join(_root, "agents", "domain_config.json")
+domain_config_path = os.path.join(_root, "generated_configs", "domain_config.json")
 try:
     with open(domain_config_path, "r", encoding="utf-8") as f:
         domain_config = json.load(f)
         tp_url = domain_config.get("trustpilot_url", "")
         if tp_url:
-            # e.g. "https://www.trustpilot.com/review/combinedinsurance.com/ca-en"
-            # parts[-2] = "combinedinsurance.com", parts[-1] = "ca-en"
-            parts        = tp_url.strip("/").split("/")
-            slug         = "/".join(parts[-2:])          # "combinedinsurance.com/ca-en"
-            company_name = parts[-2].replace("www.", "").split(".")[0].capitalize()
+            # Extract everything after "/review/" as the slug
+            # e.g. "https://www.trustpilot.com/review/www.hsbc.co.uk" → slug = "www.hsbc.co.uk"
+            # e.g. "https://www.trustpilot.com/review/combinedinsurance.com/ca-en" → slug = "combinedinsurance.com/ca-en"
+            review_marker = "/review/"
+            if review_marker in tp_url:
+                slug = tp_url.split(review_marker, 1)[1].strip("/")
+            else:
+                parts = tp_url.strip("/").split("/")
+                slug  = parts[-1]
+            company_name = slug.split("/")[0].replace("www.", "").split(".")[0].capitalize()
             COMPANIES    = [(company_name, slug)]
         else:
             COMPANIES = [("HSBC UK", "www.hsbc.co.uk")]
@@ -854,8 +859,8 @@ def crawl_company(name: str, slug: str) -> tuple[int, int]:
         url = f"{TRUSTPILOT_BASE}/{slug}?page=1&sort=recency"
         log.info(f"  [Page 1] Fetching with Playwright browser...")
         try:
-            page.goto(url, wait_until="domcontentloaded", timeout=30000)
-            page.wait_for_timeout(2000)  # let JS render
+            page.goto(url, wait_until="networkidle", timeout=45000)
+            page.wait_for_timeout(3000)  # let JS render
             html = page.content()
         except PlaywrightTimeout:
             log.error(f"  ❌ Timeout loading page 1 for {slug}")
